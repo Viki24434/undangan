@@ -1,4 +1,5 @@
 import { gardenCollectionAssets } from './gardenCollectionAssets';
+import { premiumGardenAssets } from './premiumGardenAssets';
 import { champagneAssets } from './champagneAssets';
 import { auroraAssets } from './auroraAssets';
 import { sundaPlatinumAssets } from './sundaPlatinumAssets';
@@ -60,6 +61,7 @@ const jawa = {
 };
 
 export const ornamentAssets = {
+  ...premiumGardenAssets,
   ...gardenCollectionAssets,
   ...champagneAssets,
   ...auroraAssets,

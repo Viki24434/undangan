@@ -1,0 +1,45 @@
+.invitation-platinum-sakura {
+  --color-bg: #fff7f4;
+  --color-text: #5c3d43;
+  --color-accent: #a76373;
+  --invitation-muted: #91767b;
+  --invitation-panel: #f2e2df;
+  --invitation-line: #a7637340;
+  --invitation-on-accent: #fffaf7;
+  --platinum-glow: #e9b5bd55;
+  --platinum-paper: #fff7f4ed;
+  --landscape-ground: #a6ab86;
+  --landscape-floor: #d9cfb9;
+}
+
+.invitation-platinum-sakura .champagne-scenery__name-panel {
+  background: linear-gradient(180deg, #fff9f1ed, #fff7f1ca);
+}
+
+.invitation-platinum-sakura .champagne-scenery__layer--pohon-kiri,
+.invitation-platinum-sakura .champagne-scenery__layer--pohon-kanan {
+  width: 44%;
+  height: 43%;
+  bottom: 17%;
+}
+
+.invitation-platinum-sakura .champagne-scenery__layer--pohon-kiri {
+  left: -12%;
+}
+
+.invitation-platinum-sakura .champagne-scenery__layer--pohon-kanan {
+  right: -12%;
+}
+
+.invitation-platinum-sakura .champagne-scenery__layer--kubah {
+  width: 65%;
+  height: 29%;
+  left: 17.5%;
+  bottom: 9%;
+}
+
+.invitation-platinum-sakura .champagne-scenery__layer--bawah-kiri,
+.invitation-platinum-sakura .champagne-scenery__layer--bawah-kanan {
+  width: 35%;
+  height: 21%;
+}

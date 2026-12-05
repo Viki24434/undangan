@@ -1,0 +1,50 @@
+.invitation-platinum-emerald {
+  --color-bg: #102e29;
+  --color-text: #f3ecda;
+  --color-accent: #d5b77d;
+  --invitation-muted: #b5c7ba;
+  --invitation-panel: #1c4037;
+  --invitation-line: #d5b77d44;
+  --invitation-on-accent: #102e29;
+  --platinum-glow: #a3c6a633;
+  --platinum-paper: #16382fed;
+  --landscape-ground: #335941;
+  --landscape-floor: #b7b5a1;
+}
+
+.invitation-platinum-emerald .champagne-scenery__name-panel {
+  background: linear-gradient(180deg, #153b31ee, #102e29d9);
+  box-shadow: inset 0 0 32px #d5b77d12;
+}
+
+.invitation-platinum-emerald .platinum-envelope__letter {
+  color: #244638;
+}
+
+.invitation-platinum-emerald .champagne-scenery__layer--pohon-kiri,
+.invitation-platinum-emerald .champagne-scenery__layer--pohon-kanan {
+  width: 38%;
+  height: 42%;
+  bottom: 18%;
+}
+
+.invitation-platinum-emerald .champagne-scenery__layer--pohon-kiri {
+  left: -10%;
+}
+
+.invitation-platinum-emerald .champagne-scenery__layer--pohon-kanan {
+  right: -10%;
+}
+
+.invitation-platinum-emerald .champagne-scenery__layer--kubah {
+  width: 67%;
+  height: 30%;
+  left: 16.5%;
+  bottom: 9%;
+}
+
+.invitation-platinum-emerald .champagne-scenery__layer--bawah-kiri,
+.invitation-platinum-emerald .champagne-scenery__layer--bawah-kanan {
+  width: 36%;
+  height: 22%;
+}

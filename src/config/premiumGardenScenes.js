@@ -1,0 +1,34 @@
+const gardenLayers = [
+  ['langit', 'background'],
+  ['bukit', 'bukit', 'bottom'],
+  ['pohon-kiri', 'pohon-kiri'],
+  ['pohon-kanan', 'pohon-kanan'],
+  ['lantai', 'lantai', 'bottom'],
+  ['kubah', 'kubah', 'bottom'],
+  ['daun-kiri', 'daun-kiri'],
+  ['daun-kanan', 'daun-kanan'],
+  ['atas-kiri', 'atas-kiri'],
+  ['atas-kanan', 'atas-kanan'],
+  ['bawah-kiri', 'bawah-kiri'],
+  ['bawah-kanan', 'bawah-kanan'],
+];
+
+function gardenScene(family, sky) {
+  return {
+    family,
+    sky,
+    layers: gardenLayers,
+    chapterAssets: {
+      'leaf-left': `${family}-daun-kiri`,
+      'leaf-right': `${family}-daun-kanan`,
+      'branch-left': `${family}-atas-kiri`,
+      'flower-left': `${family}-bawah-kiri`,
+      'flower-right': `${family}-bawah-kanan`,
+    },
+  };
+}
+
+export const premiumGardenScenes = {
+  'invitation-platinum-sakura': gardenScene('sakura', 'day'),
+  'invitation-platinum-emerald': gardenScene('emerald', 'night'),
+};
