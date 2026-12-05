@@ -108,7 +108,16 @@ function AnimatedChapter({ theme, chapter, children }) {
                           aspectRatio: `${asset.viewBox[2]} / ${asset.viewBox[3]}`,
                         }}
                       >
-                        <image href={asset.src} width="800" height="800" />
+                        <image
+                          href={asset.src}
+                          width="800"
+                          height="800"
+                          transform={
+                            asset.flipX
+                              ? 'translate(800 0) scale(-1 1)'
+                              : undefined
+                          }
+                        />
                       </svg>
                     ) : (
                       <img

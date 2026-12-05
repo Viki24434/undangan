@@ -1,0 +1,18 @@
+@import '../regionalPlatinum.css';
+
+.invitation-platinum-batak {
+  --color-bg: #191717;
+  --color-text: #f5ead9;
+  --color-accent: #ceaa75;
+  --invitation-muted: #bfb0a0;
+  --invitation-panel: #302322;
+  --invitation-line: #ceaa7555;
+  --invitation-on-accent: #100f0f;
+  --platinum-glow: #aa6f5833;
+  --platinum-paper: #302322ed;
+  --adat-panel-start: #302322ee;
+  --adat-panel-end: #191717d9;
+  --landscape-ground: #4c624d;
+  --landscape-floor: #9c8266;
+  --regional-building-width: 75%;
+}

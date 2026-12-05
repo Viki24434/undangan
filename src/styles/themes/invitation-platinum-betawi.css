@@ -1,0 +1,18 @@
+@import '../regionalPlatinum.css';
+
+.invitation-platinum-betawi {
+  --color-bg: #102b23;
+  --color-text: #fff2d8;
+  --color-accent: #e0bb6a;
+  --invitation-muted: #c9c1a3;
+  --invitation-panel: #1c3c30;
+  --invitation-line: #e0bb6a55;
+  --invitation-on-accent: #102b23;
+  --platinum-glow: #bba85233;
+  --platinum-paper: #18392eed;
+  --adat-panel-start: #204536ed;
+  --adat-panel-end: #102b23d9;
+  --landscape-ground: #597747;
+  --landscape-floor: #b18c62;
+  --regional-building-width: 83%;
+}

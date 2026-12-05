@@ -1,0 +1,18 @@
+@import '../regionalPlatinum.css';
+
+.invitation-platinum-bali {
+  --color-bg: #faf3e7;
+  --color-text: #4a3526;
+  --color-accent: #a37835;
+  --invitation-muted: #80694f;
+  --invitation-panel: #eddfc9;
+  --invitation-line: #a3783544;
+  --invitation-on-accent: #fffaf0;
+  --platinum-glow: #d7bc7e44;
+  --platinum-paper: #faf3e7ed;
+  --adat-panel-start: #fff8ebee;
+  --adat-panel-end: #faf3e7d4;
+  --landscape-ground: #77835a;
+  --landscape-floor: #c6ad7c;
+  --regional-building-width: 65%;
+}

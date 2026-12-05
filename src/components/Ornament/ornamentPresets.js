@@ -1,5 +1,6 @@
 import { gardenCollectionPresets } from './gardenCollectionPresets';
 import { festiveCollectionPresets } from './festiveCollectionPresets';
+import { regionalPlatinumPresets } from './regionalPlatinumPresets';
 import { premiumGardenPresets } from './premiumGardenPresets';
 
 const corner = (asset, location, width) => {
@@ -44,6 +45,7 @@ const portraitFlowers = (
 const dividerItem = (asset) => ({ asset, animation: false });
 
 export const ornamentPresets = {
+  ...regionalPlatinumPresets,
   ...festiveCollectionPresets,
   ...premiumGardenPresets,
   ...gardenCollectionPresets,

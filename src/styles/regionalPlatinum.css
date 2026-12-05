@@ -1,0 +1,79 @@
+:is(
+    .invitation-platinum-bali,
+    .invitation-platinum-betawi,
+    .invitation-platinum-batak
+  )
+  .champagne-scenery__layer--kubah {
+  width: var(--regional-building-width, 72%);
+  height: 27%;
+  left: calc((100% - var(--regional-building-width, 72%)) / 2);
+  bottom: 10%;
+}
+
+:is(
+    .invitation-platinum-bali,
+    .invitation-platinum-betawi,
+    .invitation-platinum-batak
+  )
+  .champagne-scenery__layer--pagar {
+  width: 76%;
+  height: 13%;
+  left: 12%;
+  bottom: 4%;
+  z-index: 8;
+}
+
+:is(
+    .invitation-platinum-bali,
+    .invitation-platinum-betawi,
+    .invitation-platinum-batak
+  )
+  :is(
+    .champagne-scenery__layer--bawah-kiri,
+    .champagne-scenery__layer--bawah-kanan
+  )
+  svg {
+  transform: rotate(180deg);
+}
+
+:is(
+    .invitation-platinum-bali,
+    .invitation-platinum-betawi,
+    .invitation-platinum-batak
+  )
+  :is(
+    .champagne-scenery__layer--pohon-kiri,
+    .champagne-scenery__layer--pohon-kanan
+  ) {
+  width: 44%;
+  height: 41%;
+  bottom: 16%;
+}
+
+:is(
+    .invitation-platinum-bali,
+    .invitation-platinum-betawi,
+    .invitation-platinum-batak
+  )
+  .champagne-scenery__layer--pohon-kiri {
+  left: -16%;
+}
+
+:is(
+    .invitation-platinum-bali,
+    .invitation-platinum-betawi,
+    .invitation-platinum-batak
+  )
+  .champagne-scenery__layer--pohon-kanan {
+  right: -16%;
+}
+
+:is(
+    .invitation-platinum-bali,
+    .invitation-platinum-betawi,
+    .invitation-platinum-batak
+  )
+  .invitation-cover
+  .invitation-kicker {
+  color: var(--color-text);
+}

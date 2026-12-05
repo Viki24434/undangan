@@ -1,4 +1,5 @@
 import { premiumGardenScenes } from './premiumGardenScenes';
+import { regionalPlatinumScenes } from './regionalPlatinumScenes';
 
 export const atelierLayers = [
   ['langit', 'background'],
@@ -20,6 +21,7 @@ export const atelierLayers = [
 ];
 
 export const platinumScenes = {
+  ...regionalPlatinumScenes,
   ...premiumGardenScenes,
   'invitation-platinum-nusantara': {
     family: 'platinum-nusantara',
