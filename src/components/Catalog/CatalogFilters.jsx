@@ -28,6 +28,8 @@
             onChange={(event) => onSortChange(event.target.value)}
           >
             <option value="default">Pilihan koleksi</option>
+            <option value="newest">Template terbaru</option>
+            <option value="oldest">Template terlama</option>
             <option value="asc">Nama A–Z</option>
             <option value="desc">Nama Z–A</option>
             <option value="price-asc">Harga terendah</option>

@@ -19,9 +19,14 @@ export default function useCatalogFilters() {
     ? requestedPackage
     : 'all';
   const requestedSort = params.get('sort');
-  const sort = ['asc', 'desc', 'price-asc', 'price-desc'].includes(
-    requestedSort,
-  )
+  const sort = [
+    'asc',
+    'desc',
+    'price-asc',
+    'price-desc',
+    'newest',
+    'oldest',
+  ].includes(requestedSort)
     ? requestedSort
     : 'default';
   const query = params.get('q') || '';

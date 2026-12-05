@@ -56,6 +56,16 @@ export default function CatalogContent() {
 
   if (sort !== 'default') {
     templates.sort((first, second) => {
+      if (sort === 'newest' || sort === 'oldest') {
+        const dateOrder = (first.createdAt || '').localeCompare(
+          second.createdAt || '',
+        );
+        const collectionOrder =
+          (first.catalogOrder ?? Number.MAX_SAFE_INTEGER) -
+          (second.catalogOrder ?? Number.MAX_SAFE_INTEGER);
+        const order = dateOrder || collectionOrder;
+        if (order) return sort === 'newest' ? -order : order;
+      }
       if (sort.startsWith('price-')) {
         const firstPrice = pricing.packages.find(
           (item) => item.id === first.packageId,
