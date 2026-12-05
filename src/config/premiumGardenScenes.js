@@ -29,6 +29,9 @@ function gardenScene(family, sky) {
 }
 
 export const premiumGardenScenes = {
+  'invitation-platinum-celeste': gardenScene('celeste', 'day'),
+  'invitation-platinum-ruby': gardenScene('ruby', 'night'),
+  'invitation-platinum-oasis': gardenScene('oasis', 'day'),
   'invitation-platinum-sakura': gardenScene('sakura', 'day'),
   'invitation-platinum-emerald': gardenScene('emerald', 'night'),
 };

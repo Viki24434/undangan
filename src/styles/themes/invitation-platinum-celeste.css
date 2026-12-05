@@ -1,0 +1,17 @@
+@import '../platinumPalaceCollection.css';
+
+.invitation-platinum-celeste {
+  --color-bg: #f2f6fb;
+  --color-text: #314b68;
+  --color-accent: #8e7451;
+  --invitation-muted: #6f8195;
+  --invitation-panel: #dfe8f2;
+  --invitation-line: #8e745144;
+  --invitation-on-accent: #fffaf0;
+  --platinum-glow: #9bb8d955;
+  --platinum-paper: #f2f6fbed;
+  --landscape-ground: #8caa99;
+  --landscape-floor: #d1cfbd;
+  --palace-tree-width: 37%;
+  --palace-building-width: 73%;
+}

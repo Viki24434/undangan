@@ -1,0 +1,79 @@
+:is(
+    .invitation-platinum-celeste,
+    .invitation-platinum-ruby,
+    .invitation-platinum-oasis
+  )
+  .champagne-scenery__name-panel {
+  background: linear-gradient(
+    180deg,
+    color-mix(in srgb, var(--color-bg) 94%, transparent),
+    color-mix(in srgb, var(--color-bg) 84%, transparent)
+  );
+}
+
+:is(
+    .invitation-platinum-celeste,
+    .invitation-platinum-ruby,
+    .invitation-platinum-oasis
+  )
+  :is(
+    .champagne-scenery__layer--pohon-kiri,
+    .champagne-scenery__layer--pohon-kanan
+  ) {
+  width: var(--palace-tree-width, 38%);
+  height: 43%;
+  bottom: 17%;
+}
+
+:is(
+    .invitation-platinum-celeste,
+    .invitation-platinum-ruby,
+    .invitation-platinum-oasis
+  )
+  .champagne-scenery__layer--pohon-kiri {
+  left: -10%;
+}
+
+:is(
+    .invitation-platinum-celeste,
+    .invitation-platinum-ruby,
+    .invitation-platinum-oasis
+  )
+  .champagne-scenery__layer--pohon-kanan {
+  right: -10%;
+}
+
+:is(
+    .invitation-platinum-celeste,
+    .invitation-platinum-ruby,
+    .invitation-platinum-oasis
+  )
+  .champagne-scenery__layer--kubah {
+  width: var(--palace-building-width, 68%);
+  height: 30%;
+  left: calc((100% - var(--palace-building-width, 68%)) / 2);
+  bottom: 9%;
+}
+
+:is(
+    .invitation-platinum-celeste,
+    .invitation-platinum-ruby,
+    .invitation-platinum-oasis
+  )
+  :is(
+    .champagne-scenery__layer--bawah-kiri,
+    .champagne-scenery__layer--bawah-kanan
+  ) {
+  width: 35%;
+  height: 21%;
+}
+
+:is(
+    .invitation-platinum-celeste,
+    .invitation-platinum-ruby,
+    .invitation-platinum-oasis
+  )
+  .invitation-cover
+  .invitation-kicker {
+  color: var(--color-text);
+}

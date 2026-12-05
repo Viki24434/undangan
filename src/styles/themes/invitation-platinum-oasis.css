@@ -1,0 +1,17 @@
+@import '../platinumPalaceCollection.css';
+
+.invitation-platinum-oasis {
+  --color-bg: #fcf5e8;
+  --color-text: #554b3b;
+  --color-accent: #9a7950;
+  --invitation-muted: #8c7d66;
+  --invitation-panel: #eae0cb;
+  --invitation-line: #9a795044;
+  --invitation-on-accent: #fffaf0;
+  --platinum-glow: #d7bf8755;
+  --platinum-paper: #fcf5e8ed;
+  --landscape-ground: #b7ad82;
+  --landscape-floor: #d8c9a8;
+  --palace-tree-width: 45%;
+  --palace-building-width: 66%;
+}

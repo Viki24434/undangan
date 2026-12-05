@@ -1,0 +1,21 @@
+@import '../platinumPalaceCollection.css';
+
+.invitation-platinum-ruby {
+  --color-bg: #2c1422;
+  --color-text: #f8e9e0;
+  --color-accent: #dbb777;
+  --invitation-muted: #cfb7be;
+  --invitation-panel: #462533;
+  --invitation-line: #dbb77744;
+  --invitation-on-accent: #2c1422;
+  --platinum-glow: #d4919a33;
+  --platinum-paper: #2c1422ed;
+  --landscape-ground: #515342;
+  --landscape-floor: #bea78d;
+  --palace-tree-width: 32%;
+  --palace-building-width: 64%;
+}
+
+.invitation-platinum-ruby .platinum-envelope__letter {
+  color: #5b3340;
+}
