@@ -1,0 +1,18 @@
+@import '../milestoneCollection.css';
+
+.invitation-dino-explorer {
+  --color-bg: #f6f5e9;
+  --color-text: #3c5b42;
+  --color-accent: #8b653d;
+  --invitation-muted: #7c846b;
+  --invitation-panel: #e3ead4;
+  --invitation-line: #8b653d44;
+  --invitation-on-accent: #fffdf5;
+  --occasion-radius: 100px 100px 30px 30px;
+  --font-heading: 'Trebuchet MS', 'Segoe UI', sans-serif;
+}
+
+.invitation-dino-explorer .invitation-cover-shade,
+.invitation-dino-explorer .hero-2::before {
+  background: linear-gradient(180deg, #f6f5e922, #f6f5e955);
+}

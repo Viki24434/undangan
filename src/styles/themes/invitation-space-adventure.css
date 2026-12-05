@@ -1,0 +1,31 @@
+@import '../milestoneCollection.css';
+
+.invitation-space-adventure {
+  --color-bg: #14263b;
+  --color-text: #f8efdc;
+  --color-accent: #e1ae68;
+  --invitation-muted: #a8bfcb;
+  --invitation-panel: #233d52;
+  --invitation-line: #e1ae6855;
+  --invitation-on-accent: #14263b;
+  --occasion-radius: 24px;
+  --occasion-hero-art: url('/assets/png/space_adventure_birthday/samping.png');
+  --font-heading: 'Trebuchet MS', 'Segoe UI', sans-serif;
+}
+
+.invitation-space-adventure .invitation-cover-shade {
+  background: linear-gradient(180deg, #14263b22, #14263b66);
+}
+
+.invitation-space-adventure .cover-4 .cover-4__card {
+  text-align: center;
+  border-radius: 28px;
+  outline: 1px solid var(--invitation-line);
+  outline-offset: -8px;
+}
+
+.invitation-space-adventure .cover-4__stamp {
+  content: url('/assets/png/space_adventure_birthday/hiasan.png');
+  object-fit: contain;
+  background: var(--color-bg);
+}

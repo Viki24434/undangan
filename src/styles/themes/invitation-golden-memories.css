@@ -1,0 +1,33 @@
+@import '../milestoneCollection.css';
+
+.invitation-golden-memories {
+  --color-bg: #fbf6e9;
+  --color-text: #5b4c35;
+  --color-accent: #957345;
+  --invitation-muted: #8b7c62;
+  --invitation-panel: #eae2ce;
+  --invitation-line: #95734544;
+  --invitation-on-accent: #fffdf5;
+  --occasion-radius: 16px;
+  --occasion-hero-art: url('/assets/png/anniversary_golden_memories/bawah.png');
+}
+
+.invitation-golden-memories .invitation-cover-shade {
+  background: linear-gradient(180deg, #fbf6e922, #fbf6e955);
+}
+
+.invitation-golden-memories .cover-4 .cover-4__card {
+  text-align: center;
+  outline: 1px solid var(--invitation-line);
+  outline-offset: -8px;
+}
+
+.invitation-golden-memories .cover-4__stamp {
+  content: url('/assets/png/anniversary_golden_memories/divider.png');
+  object-fit: contain;
+  background: var(--color-bg);
+}
+
+.invitation-golden-memories .hero-4__photograph {
+  border-radius: 0 0 140px 140px;
+}

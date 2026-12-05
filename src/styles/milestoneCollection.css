@@ -1,0 +1,133 @@
+:is(
+  .invitation-space-adventure,
+  .invitation-golden-memories,
+  .invitation-dino-explorer,
+  .invitation-princess-castle
+) {
+  background: var(--color-bg);
+}
+
+:is(
+    .invitation-space-adventure,
+    .invitation-golden-memories,
+    .invitation-dino-explorer,
+    .invitation-princess-castle
+  )
+  :is(
+    .invitation-cover,
+    .invitation-kicker,
+    .invitation-back,
+    .invitation-scroll
+  ) {
+  color: var(--color-text);
+}
+
+:is(
+    .invitation-space-adventure,
+    .invitation-golden-memories,
+    .invitation-dino-explorer,
+    .invitation-princess-castle
+  )
+  :is(.cover-2__frame, .cover-4__card, .hero-2__copy) {
+  color: var(--color-text);
+  border: 1px solid var(--invitation-line);
+  border-radius: var(--occasion-radius, 120px 120px 18px 18px);
+  background: color-mix(in srgb, var(--color-bg) 94%, transparent);
+  box-shadow: 0 18px 50px #00000012;
+}
+
+:is(.invitation-dino-explorer, .invitation-princess-castle) .hero-2__copy {
+  width: calc(100% - 52px);
+  margin-inline: 26px;
+  padding: 48px 18px;
+}
+
+:is(.invitation-dino-explorer, .invitation-princess-castle) .hero-2__copy h1 {
+  text-shadow: none;
+}
+
+:is(.invitation-dino-explorer, .invitation-princess-castle)
+  .hero-2__copy::before,
+:is(.invitation-dino-explorer, .invitation-princess-castle)
+  .hero-2__copy::after {
+  background: var(--invitation-line);
+}
+
+:is(
+    .invitation-space-adventure,
+    .invitation-golden-memories,
+    .invitation-dino-explorer,
+    .invitation-princess-castle
+  )
+  :is(.invitation-event-card, .invitation-form, .celebration-notes article) {
+  border: 1px solid var(--invitation-line);
+  border-radius: 18px;
+  background: var(--invitation-panel);
+}
+
+:is(
+    .invitation-space-adventure,
+    .invitation-golden-memories,
+    .invitation-dino-explorer,
+    .invitation-princess-castle
+  )
+  .invitation-monogram {
+  color: var(--color-accent);
+  border-color: var(--invitation-line);
+  background: var(--color-bg);
+}
+
+:is(.invitation-space-adventure, .invitation-golden-memories)
+  .hero-4__photograph {
+  background: var(--invitation-panel) var(--occasion-hero-art) center / auto 80%
+    no-repeat;
+}
+
+:is(.invitation-space-adventure, .invitation-golden-memories)
+  .hero-4__photograph
+  .hero-slideshow {
+  background: transparent;
+}
+
+:is(.invitation-space-adventure, .invitation-golden-memories) .hero-4__edition {
+  left: 50%;
+  bottom: 16px;
+  translate: -50% 0;
+  width: max-content;
+  color: var(--color-text);
+}
+
+:is(.invitation-space-adventure, .invitation-golden-memories)
+  .hero-4__photograph
+  .hero-slideshow__image {
+  object-fit: contain;
+  padding: 24px;
+}
+
+:is(.invitation-space-adventure, .invitation-golden-memories)
+  .hero-4__photograph
+  img[src$='/latar.webp'] {
+  opacity: 0;
+}
+
+:is(
+    .invitation-space-adventure,
+    .invitation-golden-memories,
+    .invitation-dino-explorer
+  )
+  .gallery-set__frame
+  img {
+  object-fit: contain;
+  padding: 16px;
+  background: var(--invitation-panel);
+}
+
+:is(
+    .invitation-space-adventure,
+    .invitation-golden-memories,
+    .invitation-dino-explorer,
+    .invitation-princess-castle
+  )
+  .invitation-closing {
+  padding-bottom: 140px;
+}

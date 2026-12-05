@@ -1,0 +1,36 @@
+@import '../milestoneCollection.css';
+
+.invitation-princess-castle {
+  --color-bg: #fff5f2;
+  --color-text: #704963;
+  --color-accent: #a76584;
+  --invitation-muted: #997d90;
+  --invitation-panel: #f1e2ee;
+  --invitation-line: #a7658444;
+  --invitation-on-accent: #fffaf6;
+  --occasion-radius: 150px 150px 35px 35px;
+}
+
+.invitation-princess-castle .invitation-cover-shade,
+.invitation-princess-castle .hero-1-overlay {
+  background: linear-gradient(180deg, #fff5f222, #fff5f266);
+}
+
+.invitation-princess-castle .hero-1-content {
+  width: calc(100% - 24px);
+  padding: 44px 18px;
+  border: 1px solid var(--invitation-line);
+  border-radius: var(--occasion-radius);
+  background: color-mix(in srgb, var(--color-bg) 94%, transparent);
+}
+
+.invitation-princess-castle .hero-1-title {
+  color: var(--color-text);
+  text-shadow: none;
+}
+
+.invitation-princess-castle .gallery-set__frame img {
+  object-fit: contain;
+  padding: 16px;
+  background: var(--invitation-panel);
+}

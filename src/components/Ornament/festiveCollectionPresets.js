@@ -51,6 +51,10 @@ function festivePreset(family) {
 }
 
 export const festiveCollectionPresets = {
+  'invitation-dino-explorer': festivePreset('dino-explorer'),
+  'invitation-space-adventure': festivePreset('space-adventure'),
+  'invitation-princess-castle': festivePreset('princess-castle'),
+  'invitation-golden-memories': festivePreset('golden-memories'),
   'invitation-graduation-academy': festivePreset('graduation-academy'),
   'invitation-grand-opening-atelier': festivePreset('grand-opening-atelier'),
   'invitation-home-sweet-home': festivePreset('home-sweet-home'),

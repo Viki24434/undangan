@@ -1,4 +1,8 @@
 const collections = [
+  ['dino-explorer', 'dino_explorer_birthday'],
+  ['space-adventure', 'space_adventure_birthday'],
+  ['princess-castle', 'princess_castle_birthday'],
+  ['golden-memories', 'anniversary_golden_memories'],
   ['graduation-academy', 'graduation_academy'],
   ['grand-opening-atelier', 'grand_opening_atelier'],
   ['home-sweet-home', 'home_sweet_home'],
