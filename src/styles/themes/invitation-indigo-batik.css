@@ -1,0 +1,73 @@
+@import '../atelierBotanicalCollection.css';
+
+.invitation-indigo-batik .hero-4__photograph {
+  background: var(--invitation-panel) url('/assets/png/indigo_batik/hiasan.png')
+    center / auto 80% no-repeat;
+}
+
+.invitation-indigo-batik .hero-4__photograph .hero-slideshow {
+  background: transparent;
+}
+
+.invitation-indigo-batik .hero-4__photograph img[src$='/latar.webp'] {
+  opacity: 0;
+}
+
+.invitation-indigo-batik .hero-4__photograph .hero-slideshow__image {
+  object-fit: contain;
+  padding: 24px;
+}
+
+.invitation-indigo-batik .hero-4__edition {
+  left: 50%;
+  bottom: 16px;
+  translate: -50% 0;
+  width: max-content;
+  color: var(--color-text);
+}
+
+.invitation-indigo-batik {
+  --color-bg: #192c4a;
+  --color-text: #f6eedc;
+  --color-accent: #d0af73;
+  --invitation-muted: #b1bdcb;
+  --invitation-panel: #2a405d;
+  --invitation-line: #d0af7344;
+  --invitation-on-accent: #192c4a;
+  --platinum-glow: #d0af7333;
+  --platinum-paper: #192c4aed;
+  --landscape-ground: #5f7a69;
+  --landscape-floor: #c1b397;
+}
+
+.invitation-indigo-batik .invitation-cover-shade,
+.invitation-indigo-batik .hero-2::before,
+.invitation-indigo-batik .hero-1-overlay {
+  background: linear-gradient(180deg, #192c4a22, #192c4a55);
+}
+.invitation-indigo-batik :is(.hero-2__copy, .hero-1-content) {
+  width: calc(100% - 52px);
+  margin-inline: 26px;
+  padding: 44px 18px;
+  border: 1px solid var(--invitation-line);
+  border-radius: 150px 150px 18px 18px;
+  background: color-mix(in srgb, var(--color-bg) 92%, transparent);
+  color: var(--color-text);
+}
+.invitation-indigo-batik :is(.hero-1-title, .hero-2__copy h1) {
+  text-shadow: none;
+  color: var(--color-text);
+}
+.invitation-indigo-batik .invitation-kicker {
+  color: var(--color-text);
+}
+.invitation-indigo-batik .cover-4 .cover-4__card {
+  text-align: center;
+  outline: 1px solid var(--invitation-line);
+  outline-offset: -8px;
+}
+.invitation-indigo-batik .cover-4__stamp {
+  content: url('/assets/png/indigo_batik/hiasan.png');
+  object-fit: contain;
+  background: var(--color-bg);
+}

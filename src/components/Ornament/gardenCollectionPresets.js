@@ -73,6 +73,9 @@ safari.background = {
 };
 
 export const gardenCollectionPresets = {
+  'invitation-apricot-anemone': botanicalPreset('apricot-anemone'),
+  'invitation-indigo-batik': botanicalPreset('indigo-batik'),
+  'invitation-protea-desert': botanicalPreset('protea-desert'),
   'invitation-amalfi-citrus': botanicalPreset('amalfi-citrus'),
   'invitation-amethyst-orchid': botanicalPreset('amethyst-orchid'),
   'invitation-scarlet-camellia': botanicalPreset('scarlet-camellia'),

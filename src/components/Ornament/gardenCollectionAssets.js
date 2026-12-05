@@ -1,4 +1,7 @@
 const collections = [
+  ['apricot-anemone', 'apricot_anemone'],
+  ['indigo-batik', 'indigo_batik'],
+  ['protea-desert', 'protea_desert'],
   ['amalfi-citrus', 'amalfi_citrus'],
   ['amethyst-orchid', 'amethyst_orchid'],
   ['scarlet-camellia', 'scarlet_camellia'],

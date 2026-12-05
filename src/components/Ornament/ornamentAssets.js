@@ -3,6 +3,7 @@ import { premiumGardenAssets } from './premiumGardenAssets';
 import { palaceCollectionAssets } from './palaceCollectionAssets';
 import { regionalPlatinumAssets } from './regionalPlatinumAssets';
 import { luxePlatinumAssets } from './luxePlatinumAssets';
+import { atelierPlatinumAssets } from './atelierPlatinumAssets';
 import { champagneAssets } from './champagneAssets';
 import { auroraAssets } from './auroraAssets';
 import { sundaPlatinumAssets } from './sundaPlatinumAssets';
@@ -64,6 +65,7 @@ const jawa = {
 };
 
 export const ornamentAssets = {
+  ...atelierPlatinumAssets,
   ...luxePlatinumAssets,
   ...regionalPlatinumAssets,
   ...palaceCollectionAssets,
