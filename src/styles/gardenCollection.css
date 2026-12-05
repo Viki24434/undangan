@@ -1,0 +1,127 @@
+:is(
+  .invitation-olive-garden,
+  .invitation-blue-porcelain,
+  .invitation-little-safari-birthday
+) {
+  background: var(--color-bg);
+}
+:is(
+    .invitation-olive-garden,
+    .invitation-blue-porcelain,
+    .invitation-little-safari-birthday
+  )
+  .invitation-cover-shade {
+  background: linear-gradient(180deg, #fffef510, #fffef54d);
+}
+:is(
+    .invitation-olive-garden,
+    .invitation-blue-porcelain,
+    .invitation-little-safari-birthday
+  )
+  .invitation-cover {
+  color: var(--color-text);
+}
+:is(
+    .invitation-olive-garden,
+    .invitation-blue-porcelain,
+    .invitation-little-safari-birthday
+  )
+  .cover-2
+  .cover-2__frame {
+  padding: 40px 20px 28px;
+  border: 1px solid var(--invitation-line);
+  border-radius: var(--collection-radius);
+  background: color-mix(in srgb, var(--color-bg) 88%, transparent);
+  box-shadow:
+    0 18px 50px #273d2514,
+    inset 0 0 0 7px #fff9;
+  backdrop-filter: blur(3px);
+}
+:is(
+    .invitation-olive-garden,
+    .invitation-blue-porcelain,
+    .invitation-little-safari-birthday
+  )
+  :is(.invitation-cover, .invitation-hero)
+  .invitation-kicker,
+:is(
+    .invitation-olive-garden,
+    .invitation-blue-porcelain,
+    .invitation-little-safari-birthday
+  )
+  :is(.invitation-cover, .invitation-hero)
+  .invitation-divider {
+  color: var(--color-accent);
+}
+:is(
+    .invitation-olive-garden,
+    .invitation-blue-porcelain,
+    .invitation-little-safari-birthday
+  )
+  .invitation-back {
+  color: var(--color-text);
+}
+:is(.invitation-olive-garden, .invitation-little-safari-birthday)
+  .hero-2::before {
+  background: linear-gradient(180deg, #fffef526, #fffef566 58%, #fffef51a);
+}
+:is(.invitation-olive-garden, .invitation-little-safari-birthday)
+  .hero-2__copy {
+  width: calc(100% - 56px);
+  margin: 0 28px;
+  padding: 42px 16px;
+  color: var(--color-text);
+  border-radius: var(--collection-radius);
+  background: color-mix(in srgb, var(--color-bg) 85%, transparent);
+  border: 1px solid var(--invitation-line);
+  backdrop-filter: blur(3px);
+}
+:is(.invitation-olive-garden, .invitation-little-safari-birthday)
+  .hero-2__copy
+  h1 {
+  text-shadow: none;
+  letter-spacing: -1px;
+}
+:is(.invitation-olive-garden, .invitation-little-safari-birthday)
+  .hero-2__copy::before,
+:is(.invitation-olive-garden, .invitation-little-safari-birthday)
+  .hero-2__copy::after {
+  background: var(--invitation-line);
+}
+:is(
+    .invitation-olive-garden,
+    .invitation-blue-porcelain,
+    .invitation-little-safari-birthday
+  )
+  :is(.invitation-event-card, .invitation-form, .celebration-notes article) {
+  border: 1px solid var(--invitation-line);
+  background: var(--color-bg);
+  border-radius: 18px;
+  box-shadow: 0 10px 32px #273d2509;
+}
+:is(
+    .invitation-olive-garden,
+    .invitation-blue-porcelain,
+    .invitation-little-safari-birthday
+  )
+  :is(.invitation-events, .invitation-guestbook, .invitation-closing) {
+  background: var(--invitation-panel);
+}
+:is(
+    .invitation-olive-garden,
+    .invitation-blue-porcelain,
+    .invitation-little-safari-birthday
+  )
+  .invitation-closing {
+  padding-bottom: 110px;
+}
+:is(
+    .invitation-olive-garden,
+    .invitation-blue-porcelain,
+    .invitation-little-safari-birthday
+  )
+  .invitation-monogram {
+  color: var(--color-accent);
+  border-color: var(--invitation-line);
+  background: var(--color-bg);
+}

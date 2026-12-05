@@ -1,0 +1,24 @@
+@import '../gardenCollection.css';
+
+.invitation-little-safari-birthday {
+  --color-bg: #fff8e8;
+  --color-text: #40583e;
+  --color-accent: #94692d;
+  --invitation-muted: #7a8065;
+  --invitation-panel: #edf0dc;
+  --invitation-line: #99a17a66;
+  --invitation-on-accent: #fffef7;
+  --collection-radius: 110px 110px 35px 35px;
+  --font-heading: 'Trebuchet MS', 'Segoe UI', sans-serif;
+}
+.invitation-little-safari-birthday .hero-2__copy h1 {
+  font-size: clamp(34px, 10vw, 48px);
+}
+.invitation-little-safari-birthday .cd-1-box {
+  background: var(--invitation-panel);
+  color: var(--color-accent);
+  border-radius: 24px 24px 12px 12px;
+}
+.invitation-little-safari-birthday .celebration-notes article {
+  border-radius: 25px;
+}

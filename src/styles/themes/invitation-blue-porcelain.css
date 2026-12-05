@@ -1,0 +1,33 @@
+@import '../gardenCollection.css';
+
+.invitation-blue-porcelain {
+  --color-bg: #f7f8f5;
+  --color-text: #253f61;
+  --color-accent: #52749e;
+  --invitation-muted: #718398;
+  --invitation-panel: #e5edf4;
+  --invitation-line: #7897bb55;
+  --invitation-on-accent: #fffefa;
+  --collection-radius: 12px;
+  --font-heading: Georgia, 'Times New Roman', serif;
+}
+.invitation-blue-porcelain .cover-4 .cover-4__card {
+  border-radius: 130px 130px 10px 10px;
+  background: #f7f8f5f0;
+  text-align: center;
+  padding-top: 110px;
+}
+.invitation-blue-porcelain .cover-4__postmark {
+  top: 38px;
+  left: 50%;
+  translate: -50% 0;
+}
+.invitation-blue-porcelain .hero-4__photograph {
+  border-radius: 0 0 120px 120px;
+}
+.invitation-blue-porcelain .hero-4__edition {
+  color: var(--color-text);
+}
+.invitation-blue-porcelain .hero-4__copy {
+  padding-bottom: 45px;
+}

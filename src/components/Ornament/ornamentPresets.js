@@ -1,3 +1,5 @@
+import { gardenCollectionPresets } from './gardenCollectionPresets';
+
 const corner = (asset, location, width) => {
   const corners = {
     topLeft: { position: { top: '-3%', left: '-5%' }, rotate: 0 },
@@ -40,6 +42,7 @@ const portraitFlowers = (
 const dividerItem = (asset) => ({ asset, animation: false });
 
 export const ornamentPresets = {
+  ...gardenCollectionPresets,
   'invitation-platinum-nusantara': {
     paperTexture: 'platinum-nusantara-tekstur-kertas',
     waxSeal: 'platinum-nusantara-segel-lilin',

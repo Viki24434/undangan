@@ -1,0 +1,19 @@
+@import '../gardenCollection.css';
+
+.invitation-olive-garden {
+  --color-bg: #f8f6ec;
+  --color-text: #344334;
+  --color-accent: #747b45;
+  --invitation-muted: #717763;
+  --invitation-panel: #e9ecdb;
+  --invitation-line: #87916155;
+  --invitation-on-accent: #fffef8;
+  --collection-radius: 150px 150px 18px 18px;
+  --font-heading: 'Palatino Linotype', Palatino, Georgia, serif;
+}
+.invitation-olive-garden .couple-1-img {
+  border-radius: 160px 160px 8px 8px;
+}
+.invitation-olive-garden .story-3__card {
+  border-color: var(--invitation-line);
+}
