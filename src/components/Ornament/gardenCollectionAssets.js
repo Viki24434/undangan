@@ -1,4 +1,9 @@
 const collections = [
+  ['ramadan-iftar', 'ramadan_iftar'],
+  ['halal-bihalal', 'halal_bihalal'],
+  ['reunion-journal', 'reunion_journal'],
+  ['retirement-tribute', 'retirement_tribute'],
+  ['corporate-gala', 'corporate_gala'],
   ['dino-explorer', 'dino_explorer_birthday'],
   ['space-adventure', 'space_adventure_birthday'],
   ['princess-castle', 'princess_castle_birthday'],

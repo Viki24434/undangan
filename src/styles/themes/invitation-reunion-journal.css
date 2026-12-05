@@ -1,0 +1,17 @@
+@import '../gatheringCollection.css';
+
+.invitation-reunion-journal {
+  --color-bg: #fbf3e6;
+  --color-text: #674039;
+  --color-accent: #945445;
+  --invitation-muted: #94786a;
+  --invitation-panel: #efe0cd;
+  --invitation-line: #94544544;
+  --invitation-on-accent: #fffaf2;
+  --gathering-radius: 8px;
+  --gathering-hero-art: url('/assets/png/reunion_journal/hiasan.png');
+}
+
+.invitation-reunion-journal .invitation-cover-shade {
+  background: linear-gradient(180deg, #fbf3e622, #fbf3e655);
+}

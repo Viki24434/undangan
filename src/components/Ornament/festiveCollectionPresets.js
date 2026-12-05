@@ -51,6 +51,11 @@ function festivePreset(family) {
 }
 
 export const festiveCollectionPresets = {
+  'invitation-ramadan-iftar': festivePreset('ramadan-iftar'),
+  'invitation-halal-bihalal': festivePreset('halal-bihalal'),
+  'invitation-reunion-journal': festivePreset('reunion-journal'),
+  'invitation-retirement-tribute': festivePreset('retirement-tribute'),
+  'invitation-corporate-gala': festivePreset('corporate-gala'),
   'invitation-dino-explorer': festivePreset('dino-explorer'),
   'invitation-space-adventure': festivePreset('space-adventure'),
   'invitation-princess-castle': festivePreset('princess-castle'),

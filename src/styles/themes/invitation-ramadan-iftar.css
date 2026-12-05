@@ -1,0 +1,18 @@
+@import '../gatheringCollection.css';
+
+.invitation-ramadan-iftar {
+  --color-bg: #37233d;
+  --color-text: #fff0dc;
+  --color-accent: #dfba79;
+  --invitation-muted: #c9afc5;
+  --invitation-panel: #50334e;
+  --invitation-line: #dfba7955;
+  --invitation-on-accent: #37233d;
+  --gathering-radius: 150px 150px 20px 20px;
+  --gathering-hero-art: url('/assets/png/ramadan_iftar/hiasan.png');
+}
+
+.invitation-ramadan-iftar .invitation-cover-shade,
+.invitation-ramadan-iftar .hero-2::before {
+  background: linear-gradient(180deg, #37233d22, #37233d55);
+}

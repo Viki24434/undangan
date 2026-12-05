@@ -1,0 +1,17 @@
+@import '../gatheringCollection.css';
+
+.invitation-retirement-tribute {
+  --color-bg: #f1f4f6;
+  --color-text: #3d5364;
+  --color-accent: #947249;
+  --invitation-muted: #7b8a95;
+  --invitation-panel: #dfe7ec;
+  --invitation-line: #94724944;
+  --invitation-on-accent: #fffdf5;
+  --gathering-radius: 12px;
+  --gathering-hero-art: url('/assets/png/retirement_tribute/hiasan.png');
+}
+
+.invitation-retirement-tribute .invitation-cover-shade {
+  background: linear-gradient(180deg, #f1f4f622, #f1f4f655);
+}

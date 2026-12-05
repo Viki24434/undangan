@@ -1,0 +1,31 @@
+@import '../gatheringCollection.css';
+
+.invitation-halal-bihalal {
+  --color-bg: #f6f5e9;
+  --color-text: #2d5544;
+  --color-accent: #8b7446;
+  --invitation-muted: #758773;
+  --invitation-panel: #e2ebda;
+  --invitation-line: #8b744644;
+  --invitation-on-accent: #fffdf4;
+  --gathering-radius: 120px 120px 32px 32px;
+  --gathering-hero-art: url('/assets/png/halal_bihalal/hiasan.png');
+}
+
+.invitation-halal-bihalal .invitation-cover-shade,
+.invitation-halal-bihalal .hero-1-overlay {
+  background: linear-gradient(180deg, #f6f5e922, #f6f5e955);
+}
+
+.invitation-halal-bihalal .hero-1-content {
+  width: calc(100% - 24px);
+  padding: 44px 18px;
+  border: 1px solid var(--invitation-line);
+  border-radius: var(--gathering-radius);
+  background: color-mix(in srgb, var(--color-bg) 94%, transparent);
+}
+
+.invitation-halal-bihalal .hero-1-title {
+  color: var(--color-text);
+  text-shadow: none;
+}

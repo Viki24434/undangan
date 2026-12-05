@@ -1,0 +1,17 @@
+@import '../gatheringCollection.css';
+
+.invitation-corporate-gala {
+  --color-bg: #202222;
+  --color-text: #f8edda;
+  --color-accent: #d4b47a;
+  --invitation-muted: #bbb5a6;
+  --invitation-panel: #343936;
+  --invitation-line: #d4b47a55;
+  --invitation-on-accent: #202222;
+  --gathering-radius: 6px;
+  --gathering-hero-art: url('/assets/png/corporate_gala/hiasan.png');
+}
+
+.invitation-corporate-gala .invitation-cover-shade {
+  background: linear-gradient(180deg, #20222222, #20222255);
+}

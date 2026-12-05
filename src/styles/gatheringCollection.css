@@ -1,0 +1,167 @@
+:is(
+  .invitation-ramadan-iftar,
+  .invitation-halal-bihalal,
+  .invitation-reunion-journal,
+  .invitation-retirement-tribute,
+  .invitation-corporate-gala
+) {
+  background: var(--color-bg);
+}
+:is(
+    .invitation-ramadan-iftar,
+    .invitation-halal-bihalal,
+    .invitation-reunion-journal,
+    .invitation-retirement-tribute,
+    .invitation-corporate-gala
+  )
+  :is(
+    .invitation-cover,
+    .invitation-kicker,
+    .invitation-back,
+    .invitation-scroll
+  ) {
+  color: var(--color-text);
+}
+:is(
+    .invitation-ramadan-iftar,
+    .invitation-halal-bihalal,
+    .invitation-reunion-journal,
+    .invitation-retirement-tribute,
+    .invitation-corporate-gala
+  )
+  :is(.cover-2__frame, .cover-4__card, .hero-2__copy) {
+  color: var(--color-text);
+  border: 1px solid var(--invitation-line);
+  border-radius: var(--gathering-radius);
+  background: color-mix(in srgb, var(--color-bg) 94%, transparent);
+  box-shadow: 0 18px 50px #00000012;
+}
+.invitation-ramadan-iftar .hero-2__copy {
+  width: calc(100% - 52px);
+  margin-inline: 26px;
+  padding: 48px 18px;
+}
+.invitation-ramadan-iftar .hero-2__copy h1 {
+  text-shadow: none;
+}
+.invitation-ramadan-iftar .hero-2__copy::before,
+.invitation-ramadan-iftar .hero-2__copy::after {
+  background: var(--invitation-line);
+}
+:is(
+    .invitation-ramadan-iftar,
+    .invitation-halal-bihalal,
+    .invitation-reunion-journal,
+    .invitation-retirement-tribute,
+    .invitation-corporate-gala
+  )
+  :is(.invitation-event-card, .invitation-form, .celebration-notes article) {
+  border: 1px solid var(--invitation-line);
+  border-radius: 18px;
+  background: var(--invitation-panel);
+}
+:is(
+    .invitation-ramadan-iftar,
+    .invitation-halal-bihalal,
+    .invitation-reunion-journal,
+    .invitation-retirement-tribute,
+    .invitation-corporate-gala
+  )
+  .invitation-monogram {
+  color: var(--color-accent);
+  border-color: var(--invitation-line);
+  background: var(--color-bg);
+}
+:is(
+    .invitation-ramadan-iftar,
+    .invitation-halal-bihalal,
+    .invitation-reunion-journal,
+    .invitation-retirement-tribute,
+    .invitation-corporate-gala
+  )
+  .gallery-set__frame
+  img {
+  object-fit: contain;
+  padding: 16px;
+  background: var(--invitation-panel);
+}
+:is(
+    .invitation-ramadan-iftar,
+    .invitation-halal-bihalal,
+    .invitation-reunion-journal,
+    .invitation-retirement-tribute,
+    .invitation-corporate-gala
+  )
+  .invitation-closing {
+  padding-bottom: 140px;
+}
+:is(
+    .invitation-reunion-journal,
+    .invitation-retirement-tribute,
+    .invitation-corporate-gala
+  )
+  .hero-4__photograph {
+  background: var(--invitation-panel) var(--gathering-hero-art) center / auto
+    80% no-repeat;
+}
+:is(
+    .invitation-reunion-journal,
+    .invitation-retirement-tribute,
+    .invitation-corporate-gala
+  )
+  .hero-4__photograph
+  .hero-slideshow {
+  background: transparent;
+}
+:is(
+    .invitation-reunion-journal,
+    .invitation-retirement-tribute,
+    .invitation-corporate-gala
+  )
+  .hero-4__photograph
+  .hero-slideshow__image {
+  object-fit: contain;
+  padding: 24px;
+}
+:is(
+    .invitation-reunion-journal,
+    .invitation-retirement-tribute,
+    .invitation-corporate-gala
+  )
+  .hero-4__photograph
+  img[src$='/latar.webp'] {
+  opacity: 0;
+}
+:is(
+    .invitation-reunion-journal,
+    .invitation-retirement-tribute,
+    .invitation-corporate-gala
+  )
+  .hero-4__edition {
+  left: 50%;
+  bottom: 16px;
+  translate: -50% 0;
+  width: max-content;
+  color: var(--color-text);
+}
+:is(
+    .invitation-reunion-journal,
+    .invitation-retirement-tribute,
+    .invitation-corporate-gala
+  )
+  .cover-4
+  .cover-4__card {
+  text-align: center;
+  outline: 1px solid var(--invitation-line);
+  outline-offset: -8px;
+}
+:is(
+    .invitation-reunion-journal,
+    .invitation-retirement-tribute,
+    .invitation-corporate-gala
+  )
+  .cover-4__stamp {
+  content: var(--gathering-hero-art);
+  object-fit: contain;
+  background: var(--color-bg);
+}
