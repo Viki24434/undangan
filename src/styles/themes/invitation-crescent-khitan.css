@@ -1,0 +1,22 @@
+@import '../festiveCollection.css';
+
+.invitation-crescent-khitan {
+  --color-bg: #f4f6ec;
+  --color-text: #2c4e42;
+  --color-accent: #8a7144;
+  --invitation-muted: #6e8070;
+  --invitation-panel: #e4ead9;
+  --invitation-line: #8a714444;
+  --invitation-on-accent: #fffdf4;
+  --festive-radius: 160px 160px 18px 18px;
+}
+
+.invitation-crescent-khitan .invitation-cover-shade,
+.invitation-crescent-khitan .hero-2::before {
+  background: linear-gradient(180deg, #f4f6ec22, #f4f6ec55);
+}
+
+.invitation-crescent-khitan .hero-2__copy::before,
+.invitation-crescent-khitan .hero-2__copy::after {
+  background: var(--invitation-line);
+}

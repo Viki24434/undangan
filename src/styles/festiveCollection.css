@@ -1,0 +1,108 @@
+:is(
+  .invitation-crescent-khitan,
+  .invitation-candy-birthday,
+  .invitation-crimson-imlek,
+  .invitation-cloud-aqiqah
+) {
+  background: var(--color-bg);
+}
+
+:is(
+    .invitation-crescent-khitan,
+    .invitation-candy-birthday,
+    .invitation-crimson-imlek,
+    .invitation-cloud-aqiqah
+  )
+  :is(.invitation-cover, .invitation-hero) {
+  color: var(--color-text);
+}
+
+:is(
+    .invitation-crescent-khitan,
+    .invitation-candy-birthday,
+    .invitation-crimson-imlek,
+    .invitation-cloud-aqiqah
+  )
+  :is(.invitation-kicker, .invitation-back, .invitation-scroll) {
+  color: var(--color-text);
+}
+
+:is(
+    .invitation-crescent-khitan,
+    .invitation-candy-birthday,
+    .invitation-crimson-imlek,
+    .invitation-cloud-aqiqah
+  )
+  :is(.cover-2__frame, .cover-4__card, .hero-2__copy, .hero-1-content) {
+  color: var(--color-text);
+  border: 1px solid var(--invitation-line);
+  border-radius: var(--festive-radius, 120px 120px 24px 24px);
+  background: color-mix(in srgb, var(--color-bg) 94%, transparent);
+  box-shadow: 0 16px 48px #0000000d;
+}
+
+:is(.invitation-crescent-khitan, .invitation-cloud-aqiqah) .hero-2__copy {
+  width: calc(100% - 48px);
+  margin-inline: 24px;
+  padding: 44px 18px;
+}
+
+:is(
+    .invitation-crescent-khitan,
+    .invitation-candy-birthday,
+    .invitation-crimson-imlek,
+    .invitation-cloud-aqiqah
+  )
+  :is(.invitation-cover, .invitation-hero)
+  h1 {
+  text-shadow: none;
+  font-size: clamp(32px, 9vw, 48px);
+  text-wrap: balance;
+}
+
+:is(
+    .invitation-crescent-khitan,
+    .invitation-candy-birthday,
+    .invitation-crimson-imlek,
+    .invitation-cloud-aqiqah
+  )
+  :is(.invitation-event-card, .invitation-form, .celebration-notes article) {
+  border: 1px solid var(--invitation-line);
+  border-radius: 20px;
+  background: var(--invitation-panel);
+}
+
+:is(
+    .invitation-crescent-khitan,
+    .invitation-candy-birthday,
+    .invitation-crimson-imlek,
+    .invitation-cloud-aqiqah
+  )
+  .invitation-monogram {
+  color: var(--color-accent);
+  background: var(--color-bg);
+  border-color: var(--invitation-line);
+}
+
+:is(
+    .invitation-crescent-khitan,
+    .invitation-candy-birthday,
+    .invitation-crimson-imlek,
+    .invitation-cloud-aqiqah
+  )
+  .gallery-set__frame
+  img {
+  object-fit: contain;
+  padding: 16px;
+  background: var(--invitation-panel);
+}
+
+:is(
+    .invitation-crescent-khitan,
+    .invitation-candy-birthday,
+    .invitation-crimson-imlek,
+    .invitation-cloud-aqiqah
+  )
+  .invitation-closing {
+  padding-bottom: 150px;
+}

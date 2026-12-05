@@ -1,0 +1,32 @@
+@import '../festiveCollection.css';
+
+.invitation-crimson-imlek {
+  --color-bg: #681e29;
+  --color-text: #fff0d7;
+  --color-accent: #e5c17e;
+  --invitation-muted: #ddbdab;
+  --invitation-panel: #802d37;
+  --invitation-line: #e5c17e66;
+  --invitation-on-accent: #681e29;
+  --festive-radius: 16px;
+}
+
+.invitation-crimson-imlek .invitation-cover-shade {
+  background: linear-gradient(180deg, #681e2922, #681e2955);
+}
+
+.invitation-crimson-imlek .cover-4 .cover-4__card {
+  text-align: center;
+  outline: 1px solid var(--invitation-line);
+  outline-offset: -8px;
+}
+
+.invitation-crimson-imlek .cover-4__stamp {
+  content: url('/assets/png/crimson_lantern_imlek/hiasan.png');
+  object-fit: contain;
+  background: var(--invitation-panel);
+}
+
+.invitation-crimson-imlek .hero-4__photograph {
+  border-radius: 0 0 130px 130px;
+}

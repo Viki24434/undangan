@@ -1,4 +1,5 @@
 import { gardenCollectionPresets } from './gardenCollectionPresets';
+import { festiveCollectionPresets } from './festiveCollectionPresets';
 import { premiumGardenPresets } from './premiumGardenPresets';
 
 const corner = (asset, location, width) => {
@@ -43,6 +44,7 @@ const portraitFlowers = (
 const dividerItem = (asset) => ({ asset, animation: false });
 
 export const ornamentPresets = {
+  ...festiveCollectionPresets,
   ...premiumGardenPresets,
   ...gardenCollectionPresets,
   'invitation-platinum-nusantara': {

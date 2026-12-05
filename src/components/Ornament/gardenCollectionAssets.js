@@ -1,4 +1,8 @@
 const collections = [
+  ['crescent-khitan', 'crescent_garden_khitan'],
+  ['candy-birthday', 'candy_carnival_birthday'],
+  ['crimson-imlek', 'crimson_lantern_imlek'],
+  ['cloud-aqiqah', 'cloud_bear_aqiqah'],
   ['olive-garden', 'olive_garden_wedding'],
   ['blue-porcelain', 'blue_porcelain_wedding'],
   ['autumn-dahlia', 'autumn_dahlia_wedding'],
