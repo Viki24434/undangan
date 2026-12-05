@@ -32,28 +32,6 @@ function PreviewPhone({ template, recipient }) {
           </div>
         ) : (
           <div className="playground-cover">
-            <span className="playground-cover__eyebrow">
-              {wedding ? 'THE WEDDING OF' : 'A LITTLE CELEBRATION'}
-            </span>
-            <h2>
-              {wedding ? (
-                <>
-                  Alya <em>&</em> Raka
-                </>
-              ) : (
-                <>
-                  Happy
-                  <br />
-                  <em>Birthday</em>Nara
-                </>
-              )}
-            </h2>
-            <p>
-              {wedding ? 'SEBUAH AWAL YANG INDAH' : 'HARI KECIL, BAHAGIA BESAR'}
-            </p>
-            <div className="invite-phone-rule" aria-hidden="true">
-              ✧
-            </div>
             {recipient.trim() && (
               <div className="playground-recipient" aria-live="polite">
                 <small>Dengan hangat kami mengundang</small>

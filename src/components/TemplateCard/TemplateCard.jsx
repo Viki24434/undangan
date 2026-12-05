@@ -17,24 +17,19 @@ export default function TemplateCard({
   );
   return (
     <div className="template-card-item">
-      <FavoriteButton template={template} />
       <Link to={`/t/${template.id}`} className="invite-template">
-        <div className="invite-template-art">
+        <div
+          className="invite-template-art"
+          style={{ backgroundColor: template.palette?.[0] }}
+        >
           <img
             src={template.img}
             alt={`Preview ${template.name}`}
             loading="lazy"
             decoding="async"
+            width="420"
+            height="840"
           />
-          <span className="invite-tag">{template.category}</span>
-          <div className="invite-template-cover">
-            <small>{template.category.toUpperCase()}</small>
-            <span>{template.name}</span>
-            <small>A celebration of your story</small>
-          </div>
-          <span className="invite-template-open">
-            Lihat demo <Arrow />
-          </span>
         </div>
         <div className="invite-template-caption">
           <div>
@@ -52,6 +47,7 @@ export default function TemplateCard({
               </span>
             </div>
             <h3>{template.name}</h3>
+            <span className="template-card-category">{template.category}</span>
             {template.palette && (
               <div className="template-palette" aria-label="Palet warna tema">
                 {template.palette.map((color) => (
@@ -62,10 +58,14 @@ export default function TemplateCard({
             <p>
               {template.description || 'Desain pilihan untuk momen istimewamu.'}
             </p>
+            <span className="template-card-demo">
+              Lihat demo <Arrow />
+            </span>
           </div>
         </div>
       </Link>
       <div className="template-card-actions">
+        <FavoriteButton template={template} />
         <Link className="template-edit-link" to={`/edit/${template.id}`}>
           Coba edit <span aria-hidden="true">↗</span>
         </Link>

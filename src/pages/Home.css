@@ -427,58 +427,21 @@
 }
 .invite-template-art {
   position: relative;
-  height: 350px;
+  aspect-ratio: 9 / 16;
   border-radius: 12px;
   overflow: hidden;
-  background: #233627;
+  background: #f1f0e6;
 }
 .invite-template-art img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  opacity: 0.6;
+  display: block;
+  object-fit: contain;
+  opacity: 1;
   transition: transform 0.6s;
 }
 .invite-template:hover img {
   transform: scale(1.05);
-}
-.invite-tag {
-  position: absolute;
-  left: 20px;
-  top: 20px;
-  padding: 5px 14px;
-  border-radius: 30px;
-  background: #fff9ec;
-  font-size: 10px;
-}
-.invite-template-cover {
-  position: absolute;
-  inset: 70px 20px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 14px;
-  color: #f9eed6;
-}
-.invite-template-cover span {
-  font:
-    52px Georgia,
-    serif;
-}
-.invite-template-cover small {
-  font-size: 9px;
-  letter-spacing: 3px;
-}
-.invite-template-open {
-  position: absolute;
-  bottom: 20px;
-  right: 20px;
-  color: white;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  font-size: 12px;
 }
 .invite-template-caption {
   display: flex;
@@ -835,9 +798,6 @@
   .invite-collection-grid {
     grid-template-columns: 1fr;
     gap: 20px;
-  }
-  .invite-template-art {
-    height: 330px;
   }
   .invite-collection-note {
     padding: 30px;

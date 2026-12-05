@@ -32,7 +32,7 @@ const peony = floralSet('bunga_peony');
 const sunflower = floralSet('bunga_matahari');
 const sundaExport = 'adat_sunda';
 const sunda = {
-  corner: png(sundaExport, 'sudut_kiri.png'),
+  corner: png(sundaExport, 'atas_kiri.png'),
   top: png(sundaExport, 'atas.png'),
   bottom: png(sundaExport, 'bawah.png'),
   side: png(sundaExport, 'samping.png'),
@@ -46,7 +46,7 @@ const sunda = {
 };
 const jawaExport = 'adat_jawa';
 const jawa = {
-  corner: png(jawaExport, 'sudut_kiri.png'),
+  corner: png(jawaExport, 'atas_kiri.png'),
   top: png(jawaExport, 'atas.png'),
   bottom: png(jawaExport, 'bawah.png'),
   bouquet: png(jawaExport, 'bucket.png'),
@@ -465,7 +465,7 @@ export const ornamentAssets = {
   'batak-pinar': asset(png('adat_batak', 'pinar.png'), 'arrangement'),
   'batak-sortali': asset(png('adat_batak', 'sortali.png'), 'arrangement'),
   'batak-syal': asset(png('adat_batak', 'syal_batak.png'), 'arrangement'),
-  'palembang-corner': asset(png('adat_palembang', 'sudut_kiri.png'), 'corner'),
+  'palembang-corner': asset(png('adat_palembang', 'atas_kiri.png'), 'corner'),
   'palembang-top-garland': asset(png('adat_palembang', 'atas.png'), 'garland'),
   'palembang-bottom-garland': asset(
     png('adat_palembang', 'bawah.png'),

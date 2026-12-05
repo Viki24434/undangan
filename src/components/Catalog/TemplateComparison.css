@@ -68,8 +68,9 @@
 }
 .template-comparison article > img {
   width: 100%;
-  height: 160px;
-  object-fit: cover;
+  height: 300px;
+  object-fit: contain;
+  background: #f1f0e6;
 }
 .template-comparison__copy {
   padding: 18px;

@@ -68,6 +68,28 @@
   display: flex;
   gap: 8px;
 }
+.template-card-actions .template-favorite {
+  position: static;
+  flex: 0 0 42px;
+  height: auto;
+  min-height: 42px;
+  border-radius: 7px;
+  border-color: #d6d2c8;
+}
+.template-card-category {
+  display: block;
+  margin-top: 5px;
+  color: var(--muted, #71806e);
+  font-size: 10px;
+}
+.template-card-demo {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 12px;
+  color: #355b48;
+  font-size: 12px;
+}
 .template-card-actions .template-edit-link,
 .template-compare-button {
   flex: 1;

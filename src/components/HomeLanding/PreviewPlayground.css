@@ -58,6 +58,22 @@
   padding: 24px 15px;
   background: linear-gradient(#13261f22, #13261fbf);
 }
+.playground-phone > img {
+  opacity: 1;
+  object-fit: contain;
+}
+.playground-phone.is-opened .invite-phone-content {
+  background: #173628ed;
+}
+.playground-phone:not(.is-opened) .invite-phone-content {
+  background: none;
+  padding: 18px 12px;
+}
+.playground-phone:not(.is-opened) .playground-recipient {
+  padding: 8px;
+  border-radius: 10px;
+  background: #243e35ed;
+}
 .playground-phone .invite-phone-content h2 {
   font-size: 36px;
   line-height: 1.05;

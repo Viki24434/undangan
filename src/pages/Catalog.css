@@ -314,16 +314,6 @@
   display: block;
   min-width: 0;
 }
-.catalog-grid .invite-template-art {
-  height: 390px;
-}
-.invite-template-cover span {
-  font-size: clamp(28px, 3.5vw, 48px);
-  text-align: center;
-  line-height: 1.15;
-  max-width: 100%;
-  overflow-wrap: anywhere;
-}
 .catalog-grid .invite-template-caption h3 {
   font-size: 15px;
 }
@@ -395,9 +385,6 @@
   .catalog-sort select,
   .package-filter select {
     font-size: 16px;
-  }
-  .catalog-grid .invite-template-art {
-    height: 370px;
   }
   .catalog-help {
     padding: 25px;
