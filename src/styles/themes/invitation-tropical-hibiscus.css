@@ -1,0 +1,31 @@
+@import '../goldBotanicalCollection.css';
+
+.invitation-tropical-hibiscus {
+  --color-bg: #f4faf5;
+  --color-text: #194a45;
+  --color-accent: #bd6759;
+  --invitation-muted: #64887e;
+  --invitation-panel: #dfede4;
+  --invitation-line: #56877c44;
+  --invitation-on-accent: #fffaf3;
+  --gold-frame-radius: 150px 150px 80px 80px;
+  --font-heading: 'Palatino Linotype', Palatino, Georgia, serif;
+}
+
+.invitation-tropical-hibiscus .invitation-cover-shade,
+.invitation-tropical-hibiscus .hero-1-overlay {
+  background: linear-gradient(180deg, #f4faf51a, #f4faf54d);
+}
+
+.invitation-tropical-hibiscus .hero-1-content {
+  width: calc(100% - 30px);
+  padding: 46px 20px;
+  border-block: 1px solid var(--invitation-line);
+  border-radius: 160px 160px 80px 80px;
+  background: color-mix(in srgb, var(--color-bg) 88%, transparent);
+}
+
+.invitation-tropical-hibiscus .hero-1-title {
+  color: var(--color-text);
+  text-shadow: none;
+}

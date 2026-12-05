@@ -1,6 +1,9 @@
 const collections = [
   ['olive-garden', 'olive_garden_wedding'],
   ['blue-porcelain', 'blue_porcelain_wedding'],
+  ['autumn-dahlia', 'autumn_dahlia_wedding'],
+  ['magnolia-noir', 'magnolia_noir_wedding'],
+  ['tropical-hibiscus', 'tropical_hibiscus_wedding'],
   [
     'little-safari',
     'little_safari_birthday',

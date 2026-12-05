@@ -1,0 +1,40 @@
+@import '../goldBotanicalCollection.css';
+
+.invitation-autumn-dahlia {
+  --color-bg: #fff7ed;
+  --color-text: #58392c;
+  --color-accent: #a65936;
+  --invitation-muted: #92735e;
+  --invitation-panel: #f0dfcd;
+  --invitation-line: #a6593640;
+  --invitation-on-accent: #fffaf3;
+  --font-heading: 'Palatino Linotype', Palatino, Georgia, serif;
+}
+
+.invitation-autumn-dahlia .invitation-cover-shade,
+.invitation-autumn-dahlia .hero-2::before {
+  background: linear-gradient(180deg, #fff7ed33, #fff7ed77);
+}
+
+.invitation-autumn-dahlia .hero-2__copy {
+  width: calc(100% - 52px);
+  margin-inline: 26px;
+  padding: 48px 18px;
+  border: 1px solid var(--invitation-line);
+  border-radius: 160px 160px 12px 12px;
+  background: color-mix(in srgb, var(--color-bg) 90%, transparent);
+  color: var(--color-text);
+}
+
+.invitation-autumn-dahlia .hero-2__copy h1 {
+  text-shadow: none;
+}
+
+.invitation-autumn-dahlia .hero-2__copy::before,
+.invitation-autumn-dahlia .hero-2__copy::after {
+  background: var(--invitation-line);
+}
+
+.invitation-autumn-dahlia .couple-1-img {
+  border-radius: 160px 160px 12px 12px;
+}

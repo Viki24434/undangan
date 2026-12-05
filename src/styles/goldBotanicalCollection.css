@@ -1,0 +1,88 @@
+:is(
+  .invitation-autumn-dahlia,
+  .invitation-magnolia-noir,
+  .invitation-tropical-hibiscus
+) {
+  background: var(--color-bg);
+}
+
+:is(
+    .invitation-autumn-dahlia,
+    .invitation-magnolia-noir,
+    .invitation-tropical-hibiscus
+  )
+  .invitation-cover {
+  color: var(--color-text);
+}
+
+:is(
+    .invitation-autumn-dahlia,
+    .invitation-magnolia-noir,
+    .invitation-tropical-hibiscus
+  )
+  :is(.invitation-cover, .invitation-hero)
+  .invitation-kicker {
+  color: var(--color-text);
+}
+
+:is(
+    .invitation-autumn-dahlia,
+    .invitation-magnolia-noir,
+    .invitation-tropical-hibiscus
+  )
+  :is(.cover-2__frame, .cover-4__card) {
+  border: 1px solid var(--invitation-line);
+  border-radius: var(--gold-frame-radius, 150px 150px 12px 12px);
+  background: color-mix(in srgb, var(--color-bg) 92%, transparent);
+  box-shadow: 0 18px 50px #00000018;
+  backdrop-filter: blur(3px);
+}
+
+:is(
+    .invitation-autumn-dahlia,
+    .invitation-magnolia-noir,
+    .invitation-tropical-hibiscus
+  )
+  :is(.invitation-back, .invitation-scroll) {
+  color: var(--color-accent);
+}
+
+:is(
+    .invitation-autumn-dahlia,
+    .invitation-magnolia-noir,
+    .invitation-tropical-hibiscus
+  )
+  :is(.invitation-event-card, .invitation-form) {
+  border: 1px solid var(--invitation-line);
+  border-radius: 18px;
+  background: var(--color-bg);
+}
+
+:is(
+    .invitation-autumn-dahlia,
+    .invitation-magnolia-noir,
+    .invitation-tropical-hibiscus
+  )
+  :is(.invitation-events, .invitation-guestbook, .invitation-closing) {
+  background: var(--invitation-panel);
+}
+
+:is(
+    .invitation-autumn-dahlia,
+    .invitation-magnolia-noir,
+    .invitation-tropical-hibiscus
+  )
+  .invitation-monogram {
+  color: var(--color-accent);
+  border-color: var(--invitation-line);
+  background: var(--color-bg);
+}
+
+:is(
+    .invitation-autumn-dahlia,
+    .invitation-magnolia-noir,
+    .invitation-tropical-hibiscus
+  )
+  .invitation-closing {
+  padding-bottom: 115px;
+}

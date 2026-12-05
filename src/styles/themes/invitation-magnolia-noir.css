@@ -1,0 +1,44 @@
+@import '../goldBotanicalCollection.css';
+
+.invitation-magnolia-noir {
+  --color-bg: #1e2422;
+  --color-text: #f5f0e5;
+  --color-accent: #cdb582;
+  --invitation-muted: #b8b4a7;
+  --invitation-panel: #2b3330;
+  --invitation-line: #cdb58255;
+  --invitation-on-accent: #1e2422;
+  --gold-frame-radius: 10px;
+  --font-heading: Georgia, 'Times New Roman', serif;
+}
+
+.invitation-magnolia-noir .invitation-cover-shade {
+  background: linear-gradient(180deg, #151b1833, #151b1877);
+}
+
+.invitation-magnolia-noir .cover-4 .cover-4__card {
+  padding-top: 108px;
+  text-align: center;
+  outline: 1px solid var(--invitation-line);
+  outline-offset: -8px;
+}
+
+.invitation-magnolia-noir .cover-4__postmark {
+  top: 38px;
+  left: 50%;
+  translate: -50% 0;
+}
+
+.invitation-magnolia-noir .cover-4__stamp {
+  content: url('/assets/png/magnolia_noir_wedding/hiasan.png');
+  object-fit: contain;
+  padding: 8px;
+}
+
+.invitation-magnolia-noir .hero-4__photograph {
+  border-radius: 0 0 160px 160px;
+}
+
+.invitation-magnolia-noir .hero-4__copy {
+  padding-bottom: 50px;
+}
