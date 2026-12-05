@@ -1,0 +1,11 @@
+# Prompt foto default pengantin
+
+Foto contoh sintetis dibuat dengan imagegen untuk data demo template. Hasil akhir dikompresi menjadi WebP lokal.
+
+## Pengantin pria
+
+Photorealistic professional editorial wedding portrait of an adult Indonesian groom, age around 28, short neatly styled black hair, clean shaven, wearing an elegant ivory wedding suit with ivory waistcoat, white shirt and champagne tie, a small white rose boutonniere on his lapel. SINGLE person ONLY. Vertical 2:3 photograph, upper body from head to just below waist, standing naturally facing camera with a gentle warm smile. Entire head and shoulders clearly visible, head centered horizontally, top of hair or veil has generous 15 percent empty margin above to fit an arched invitation portrait frame. Eyes near upper third, natural proportions and realistic skin detail. Soft warm daylight, subtle blurred neutral ivory garden background with faint sage tones, clean refined timeless Indonesian wedding photography. Professional camera, 85mm portrait lens, shallow depth of field, natural neutral color grading. No text, watermark, frame, crown, other people, collage, dark backdrop or excessive retouching. This is a sample wedding invitation portrait.
+
+## Pengantin wanita
+
+Photorealistic professional editorial wedding portrait of an adult Indonesian bride, age around 27, wearing an elegant modest long sleeved ivory bridal gown with fine embroidery, ivory hijab neatly framing her face and a sheer ivory bridal veil, holding a small ivory rose bouquet low at her waist. SINGLE person ONLY. Vertical 2:3 photograph, upper body from head to just below waist, standing naturally facing camera with a gentle warm smile. Entire head and shoulders clearly visible, head centered horizontally, top of hair or veil has generous 15 percent empty margin above to fit an arched invitation portrait frame. Eyes near upper third, natural proportions and realistic skin detail. Soft warm daylight, subtle blurred neutral ivory garden background with faint sage tones, clean refined timeless Indonesian wedding photography. Professional camera, 85mm portrait lens, shallow depth of field, natural neutral color grading. No text, watermark, frame, crown, other people, collage, dark backdrop or excessive retouching. This is a sample wedding invitation portrait.
