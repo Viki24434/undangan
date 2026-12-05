@@ -1,0 +1,49 @@
+.invitation-platinum-marigold {
+  --color-bg: #fff0dc;
+  --color-text: #6d4735;
+  --color-accent: #a96635;
+  --invitation-muted: #a3896a;
+  --invitation-panel: #f0ddc4;
+  --invitation-line: #a9663544;
+  --invitation-on-accent: #fffaf1;
+  --platinum-glow: #a9663533;
+  --platinum-paper: #fff0dced;
+  --landscape-ground: #bc9b6e;
+  --landscape-floor: #d2b38a;
+}
+
+.invitation-platinum-marigold .champagne-scenery__name-panel {
+  background: linear-gradient(180deg, #fff0dcee, #fff0dcd9);
+}
+.invitation-platinum-marigold .platinum-envelope__letter {
+  color: #4a4350;
+}
+.invitation-platinum-marigold
+  :is(
+    .champagne-scenery__layer--pohon-kiri,
+    .champagne-scenery__layer--pohon-kanan
+  ) {
+  width: 40%;
+  height: 42%;
+  bottom: 17%;
+}
+.invitation-platinum-marigold .champagne-scenery__layer--pohon-kiri {
+  left: -11%;
+}
+.invitation-platinum-marigold .champagne-scenery__layer--pohon-kanan {
+  right: -11%;
+}
+.invitation-platinum-marigold .champagne-scenery__layer--kubah {
+  width: 69%;
+  height: 29%;
+  left: 15.5%;
+  bottom: 9%;
+}
+.invitation-platinum-marigold
+  :is(
+    .champagne-scenery__layer--bawah-kiri,
+    .champagne-scenery__layer--bawah-kanan
+  ) {
+  width: 35%;
+  height: 21%;
+}

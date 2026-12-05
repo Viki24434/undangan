@@ -1,0 +1,37 @@
+@import '../sereneBotanicalCollection.css';
+
+.invitation-copper-zinnia {
+  --color-bg: #342820;
+  --color-text: #f7eddf;
+  --color-accent: #d2a071;
+  --invitation-muted: #b9a58d;
+  --invitation-panel: #4b382c;
+  --invitation-line: #d2a07144;
+  --invitation-on-accent: #342820;
+  --platinum-glow: #d2a07133;
+  --platinum-paper: #342820ed;
+  --landscape-ground: #5f7a69;
+  --landscape-floor: #c1b397;
+}
+
+.invitation-copper-zinnia .invitation-cover-shade,
+.invitation-copper-zinnia .hero-2::before,
+.invitation-copper-zinnia .hero-1-overlay {
+  background: linear-gradient(180deg, #34282022, #34282055);
+}
+.invitation-copper-zinnia :is(.hero-2__copy, .hero-1-content) {
+  width: calc(100% - 52px);
+  margin-inline: 26px;
+  padding: 44px 18px;
+  border: 1px solid var(--invitation-line);
+  border-radius: 150px 150px 18px 18px;
+  background: color-mix(in srgb, var(--color-bg) 92%, transparent);
+  color: var(--color-text);
+}
+.invitation-copper-zinnia :is(.hero-1-title, .hero-2__copy h1) {
+  text-shadow: none;
+  color: var(--color-text);
+}
+.invitation-copper-zinnia .invitation-kicker {
+  color: var(--color-text);
+}

@@ -62,6 +62,8 @@ function gardenPreset(family) {
 }
 
 export const premiumGardenPresets = {
+  'invitation-platinum-bamboo': gardenPreset('bamboo'),
+  'invitation-platinum-marigold': gardenPreset('marigold'),
   'invitation-platinum-moonlit': gardenPreset('moonlit'),
   'invitation-platinum-azure': gardenPreset('azure'),
   'invitation-platinum-vineyard': gardenPreset('vineyard'),

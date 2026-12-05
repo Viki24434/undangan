@@ -6,6 +6,7 @@ import { luxePlatinumAssets } from './luxePlatinumAssets';
 import { atelierPlatinumAssets } from './atelierPlatinumAssets';
 import { estatePlatinumAssets } from './estatePlatinumAssets';
 import { luminousPlatinumAssets } from './luminousPlatinumAssets';
+import { serenePlatinumAssets } from './serenePlatinumAssets';
 import { champagneAssets } from './champagneAssets';
 import { auroraAssets } from './auroraAssets';
 import { sundaPlatinumAssets } from './sundaPlatinumAssets';
@@ -70,6 +71,7 @@ export const ornamentAssets = {
   ...atelierPlatinumAssets,
   ...estatePlatinumAssets,
   ...luminousPlatinumAssets,
+  ...serenePlatinumAssets,
   ...luxePlatinumAssets,
   ...regionalPlatinumAssets,
   ...palaceCollectionAssets,

@@ -1,4 +1,7 @@
 const collections = [
+  ['ivory-tulip', 'ivory_tulip'],
+  ['dusty-blue-delphinium', 'dusty_blue_delphinium'],
+  ['copper-zinnia', 'copper_zinnia'],
   ['buttercream-daisy', 'buttercream_daisy'],
   ['crimson-peony', 'crimson_peony'],
   ['sage-camellia', 'sage_camellia'],

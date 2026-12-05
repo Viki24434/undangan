@@ -1,0 +1,50 @@
+@import '../sereneBotanicalCollection.css';
+
+.invitation-ivory-tulip {
+  --color-bg: #f8f5e9;
+  --color-text: #4e5949;
+  --color-accent: #8a7447;
+  --invitation-muted: #8b9580;
+  --invitation-panel: #e8ead9;
+  --invitation-line: #8a744744;
+  --invitation-on-accent: #fffaf1;
+  --platinum-glow: #8a744733;
+  --platinum-paper: #f8f5e9ed;
+  --landscape-ground: #5f7a69;
+  --landscape-floor: #c1b397;
+}
+
+.invitation-ivory-tulip .invitation-cover-shade,
+.invitation-ivory-tulip .hero-2::before,
+.invitation-ivory-tulip .hero-1-overlay {
+  background: linear-gradient(180deg, #f8f5e922, #f8f5e955);
+}
+.invitation-ivory-tulip :is(.hero-2__copy, .hero-1-content) {
+  width: calc(100% - 52px);
+  margin-inline: 26px;
+  padding: 44px 18px;
+  border: 1px solid var(--invitation-line);
+  border-radius: 150px 150px 18px 18px;
+  background: color-mix(in srgb, var(--color-bg) 92%, transparent);
+  color: var(--color-text);
+}
+.invitation-ivory-tulip :is(.hero-1-title, .hero-2__copy h1) {
+  text-shadow: none;
+  color: var(--color-text);
+}
+.invitation-ivory-tulip .invitation-kicker {
+  color: var(--color-text);
+}
+
+.celebration-template.invitation-ivory-tulip
+  :is(.hero-1-title, .hero-1-subtitle, .hero-1-quote) {
+  color: var(--color-text);
+}
+.celebration-template.invitation-ivory-tulip .hero-1-container {
+  --color-text: inherit;
+  --color-accent: inherit;
+  color: var(--color-text);
+}
+.celebration-template.invitation-ivory-tulip .hero-1-overlay {
+  background: linear-gradient(180deg, #f8f5e922, #f8f5e955);
+}
