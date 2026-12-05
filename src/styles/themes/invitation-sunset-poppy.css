@@ -1,0 +1,37 @@
+@import '../estateBotanicalCollection.css';
+
+.invitation-sunset-poppy {
+  --color-bg: #fff6eb;
+  --color-text: #694d3e;
+  --color-accent: #b45e43;
+  --invitation-muted: #9b7b66;
+  --invitation-panel: #f0dfcc;
+  --invitation-line: #b45e4344;
+  --invitation-on-accent: #fffaf1;
+  --platinum-glow: #b45e4333;
+  --platinum-paper: #fff6ebed;
+  --landscape-ground: #5f7a69;
+  --landscape-floor: #c1b397;
+}
+
+.invitation-sunset-poppy .invitation-cover-shade,
+.invitation-sunset-poppy .hero-2::before,
+.invitation-sunset-poppy .hero-1-overlay {
+  background: linear-gradient(180deg, #fff6eb22, #fff6eb55);
+}
+.invitation-sunset-poppy :is(.hero-2__copy, .hero-1-content) {
+  width: calc(100% - 52px);
+  margin-inline: 26px;
+  padding: 44px 18px;
+  border: 1px solid var(--invitation-line);
+  border-radius: 150px 150px 18px 18px;
+  background: color-mix(in srgb, var(--color-bg) 92%, transparent);
+  color: var(--color-text);
+}
+.invitation-sunset-poppy :is(.hero-1-title, .hero-2__copy h1) {
+  text-shadow: none;
+  color: var(--color-text);
+}
+.invitation-sunset-poppy .invitation-kicker {
+  color: var(--color-text);
+}
