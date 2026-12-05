@@ -1,4 +1,8 @@
 const collections = [
+  ['graduation-academy', 'graduation_academy'],
+  ['grand-opening-atelier', 'grand_opening_atelier'],
+  ['home-sweet-home', 'home_sweet_home'],
+  ['engagement-bloom', 'engagement_bloom'],
   ['crescent-khitan', 'crescent_garden_khitan'],
   ['candy-birthday', 'candy_carnival_birthday'],
   ['crimson-imlek', 'crimson_lantern_imlek'],

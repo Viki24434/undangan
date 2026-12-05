@@ -1,0 +1,17 @@
+@import '../occasionCollection.css';
+
+.invitation-engagement-bloom {
+  --color-bg: #fff6f1;
+  --color-text: #67434a;
+  --color-accent: #a76476;
+  --invitation-muted: #95777c;
+  --invitation-panel: #f0dfe0;
+  --invitation-line: #a7647644;
+  --invitation-on-accent: #fffaf6;
+  --occasion-radius: 160px 160px 18px 18px;
+}
+
+.invitation-engagement-bloom .invitation-cover-shade,
+.invitation-engagement-bloom .hero-2::before {
+  background: linear-gradient(180deg, #fff6f122, #fff6f155);
+}

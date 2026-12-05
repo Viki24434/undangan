@@ -1,0 +1,17 @@
+@import '../occasionCollection.css';
+
+.invitation-home-sweet-home {
+  --color-bg: #faf6e9;
+  --color-text: #455b43;
+  --color-accent: #8b7448;
+  --invitation-muted: #7c846b;
+  --invitation-panel: #e7ebd9;
+  --invitation-line: #8b744844;
+  --invitation-on-accent: #fffdf4;
+  --occasion-radius: 150px 150px 24px 24px;
+}
+
+.invitation-home-sweet-home .invitation-cover-shade,
+.invitation-home-sweet-home .hero-2::before {
+  background: linear-gradient(180deg, #faf6e922, #faf6e955);
+}

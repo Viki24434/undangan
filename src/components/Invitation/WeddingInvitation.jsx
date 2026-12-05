@@ -37,7 +37,7 @@ export default function WeddingInvitation({
     <InvitationLayout
       theme={theme}
       title={`${data.groom.name} & ${data.bride.name}`}
-      subtitle="THE WEDDING CELEBRATION"
+      subtitle={data.subtitle || 'THE WEDDING CELEBRATION'}
       image={data.image}
       images={data.photos}
       sunlightEnabled={data.sunlightEnabled}

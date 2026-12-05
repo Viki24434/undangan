@@ -1,0 +1,28 @@
+@import '../occasionCollection.css';
+
+.invitation-grand-opening-atelier {
+  --color-bg: #faf6ee;
+  --color-text: #343b34;
+  --color-accent: #8e744f;
+  --invitation-muted: #7a7c6d;
+  --invitation-panel: #e9e6d8;
+  --invitation-line: #8e744f44;
+  --invitation-on-accent: #fffdf5;
+  --occasion-radius: 8px;
+  --occasion-hero-art: url('/assets/png/grand_opening_atelier/hiasan.png');
+  --font-heading: Georgia, 'Times New Roman', serif;
+}
+
+.invitation-grand-opening-atelier .invitation-cover-shade {
+  background: linear-gradient(180deg, #faf6ee22, #faf6ee55);
+}
+
+.invitation-grand-opening-atelier .cover-4__stamp {
+  content: url('/assets/png/grand_opening_atelier/hiasan.png');
+  object-fit: contain;
+  background: var(--color-bg);
+}
+
+.invitation-grand-opening-atelier .hero-4__photograph {
+  border-radius: 0 0 120px 120px;
+}

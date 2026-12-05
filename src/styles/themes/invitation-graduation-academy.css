@@ -1,0 +1,33 @@
+@import '../occasionCollection.css';
+
+.invitation-graduation-academy {
+  --color-bg: #17263f;
+  --color-text: #f7f0df;
+  --color-accent: #d5b778;
+  --invitation-muted: #b6c1cf;
+  --invitation-panel: #233753;
+  --invitation-line: #d5b77855;
+  --invitation-on-accent: #17263f;
+  --occasion-radius: 12px;
+  --occasion-hero-art: url('/assets/png/graduation_academy/hiasan.png');
+}
+
+.invitation-graduation-academy .invitation-cover-shade {
+  background: linear-gradient(180deg, #17263f22, #17263f55);
+}
+
+.invitation-graduation-academy .cover-4 .cover-4__card {
+  text-align: center;
+  outline: 1px solid var(--invitation-line);
+  outline-offset: -8px;
+}
+
+.invitation-graduation-academy .cover-4__stamp {
+  content: url('/assets/png/graduation_academy/hiasan.png');
+  object-fit: contain;
+  background: var(--color-bg);
+}
+
+.invitation-graduation-academy .hero-4__photograph {
+  border-bottom: 1px solid var(--invitation-line);
+}
