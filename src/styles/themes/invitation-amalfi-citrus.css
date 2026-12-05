@@ -1,0 +1,37 @@
+@import '../luxeBotanicalCollection.css';
+
+.invitation-amalfi-citrus {
+  --color-bg: #fff9e9;
+  --color-text: #425b46;
+  --color-accent: #a27a31;
+  --invitation-muted: #809071;
+  --invitation-panel: #e8edda;
+  --invitation-line: #a27a3144;
+  --invitation-on-accent: #fffaf1;
+  --platinum-glow: #a27a3133;
+  --platinum-paper: #fff9e9ed;
+  --landscape-ground: #5f7a69;
+  --landscape-floor: #c1b397;
+}
+
+.invitation-amalfi-citrus .invitation-cover-shade,
+.invitation-amalfi-citrus .hero-2::before,
+.invitation-amalfi-citrus .hero-1-overlay {
+  background: linear-gradient(180deg, #fff9e922, #fff9e955);
+}
+.invitation-amalfi-citrus :is(.hero-2__copy, .hero-1-content) {
+  width: calc(100% - 52px);
+  margin-inline: 26px;
+  padding: 44px 18px;
+  border: 1px solid var(--invitation-line);
+  border-radius: 150px 150px 18px 18px;
+  background: color-mix(in srgb, var(--color-bg) 92%, transparent);
+  color: var(--color-text);
+}
+.invitation-amalfi-citrus :is(.hero-1-title, .hero-2__copy h1) {
+  text-shadow: none;
+  color: var(--color-text);
+}
+.invitation-amalfi-citrus .invitation-kicker {
+  color: var(--color-text);
+}

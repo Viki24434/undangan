@@ -1,4 +1,7 @@
 const collections = [
+  ['amalfi-citrus', 'amalfi_citrus'],
+  ['amethyst-orchid', 'amethyst_orchid'],
+  ['scarlet-camellia', 'scarlet_camellia'],
   ['ramadan-iftar', 'ramadan_iftar'],
   ['halal-bihalal', 'halal_bihalal'],
   ['reunion-journal', 'reunion_journal'],
