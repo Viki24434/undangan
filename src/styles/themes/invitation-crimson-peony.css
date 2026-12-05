@@ -1,0 +1,37 @@
+@import '../luminousBotanicalCollection.css';
+
+.invitation-crimson-peony {
+  --color-bg: #381c2a;
+  --color-text: #f8eddd;
+  --color-accent: #d2ad75;
+  --invitation-muted: #c6a9ab;
+  --invitation-panel: #522738;
+  --invitation-line: #d2ad7544;
+  --invitation-on-accent: #381c2a;
+  --platinum-glow: #d2ad7533;
+  --platinum-paper: #381c2aed;
+  --landscape-ground: #5f7a69;
+  --landscape-floor: #c1b397;
+}
+
+.invitation-crimson-peony .invitation-cover-shade,
+.invitation-crimson-peony .hero-2::before,
+.invitation-crimson-peony .hero-1-overlay {
+  background: linear-gradient(180deg, #381c2a22, #381c2a55);
+}
+.invitation-crimson-peony :is(.hero-2__copy, .hero-1-content) {
+  width: calc(100% - 52px);
+  margin-inline: 26px;
+  padding: 44px 18px;
+  border: 1px solid var(--invitation-line);
+  border-radius: 150px 150px 18px 18px;
+  background: color-mix(in srgb, var(--color-bg) 92%, transparent);
+  color: var(--color-text);
+}
+.invitation-crimson-peony :is(.hero-1-title, .hero-2__copy h1) {
+  text-shadow: none;
+  color: var(--color-text);
+}
+.invitation-crimson-peony .invitation-kicker {
+  color: var(--color-text);
+}

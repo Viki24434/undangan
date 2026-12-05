@@ -1,0 +1,88 @@
+:is(
+  .invitation-buttercream-daisy,
+  .invitation-crimson-peony,
+  .invitation-sage-camellia
+) {
+  background: var(--color-bg);
+}
+
+:is(
+    .invitation-buttercream-daisy,
+    .invitation-crimson-peony,
+    .invitation-sage-camellia
+  )
+  .invitation-cover {
+  color: var(--color-text);
+}
+
+:is(
+    .invitation-buttercream-daisy,
+    .invitation-crimson-peony,
+    .invitation-sage-camellia
+  )
+  :is(.invitation-cover, .invitation-hero)
+  .invitation-kicker {
+  color: var(--color-text);
+}
+
+:is(
+    .invitation-buttercream-daisy,
+    .invitation-crimson-peony,
+    .invitation-sage-camellia
+  )
+  :is(.cover-2__frame, .cover-4__card) {
+  border: 1px solid var(--invitation-line);
+  border-radius: var(--gold-frame-radius, 150px 150px 12px 12px);
+  background: color-mix(in srgb, var(--color-bg) 92%, transparent);
+  box-shadow: 0 18px 50px #00000018;
+  backdrop-filter: blur(3px);
+}
+
+:is(
+    .invitation-buttercream-daisy,
+    .invitation-crimson-peony,
+    .invitation-sage-camellia
+  )
+  :is(.invitation-back, .invitation-scroll) {
+  color: var(--color-accent);
+}
+
+:is(
+    .invitation-buttercream-daisy,
+    .invitation-crimson-peony,
+    .invitation-sage-camellia
+  )
+  :is(.invitation-event-card, .invitation-form) {
+  border: 1px solid var(--invitation-line);
+  border-radius: 18px;
+  background: var(--color-bg);
+}
+
+:is(
+    .invitation-buttercream-daisy,
+    .invitation-crimson-peony,
+    .invitation-sage-camellia
+  )
+  :is(.invitation-events, .invitation-guestbook, .invitation-closing) {
+  background: var(--invitation-panel);
+}
+
+:is(
+    .invitation-buttercream-daisy,
+    .invitation-crimson-peony,
+    .invitation-sage-camellia
+  )
+  .invitation-monogram {
+  color: var(--color-accent);
+  border-color: var(--invitation-line);
+  background: var(--color-bg);
+}
+
+:is(
+    .invitation-buttercream-daisy,
+    .invitation-crimson-peony,
+    .invitation-sage-camellia
+  )
+  .invitation-closing {
+  padding-bottom: 115px;
+}

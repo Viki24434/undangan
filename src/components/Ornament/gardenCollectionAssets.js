@@ -1,4 +1,7 @@
 const collections = [
+  ['buttercream-daisy', 'buttercream_daisy'],
+  ['crimson-peony', 'crimson_peony'],
+  ['sage-camellia', 'sage_camellia'],
   ['sunset-poppy', 'sunset_poppy'],
   ['teal-lotus', 'teal_lotus'],
   ['chocolate-dahlia', 'chocolate_dahlia'],
