@@ -1,6 +1,8 @@
 Options -Indexes
 DirectoryIndex index.html
 RewriteEngine On
+RewriteRule ^api(?:/.*)?$ - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+RewriteRule ^api(?:/.*)?$ api-entry.php [QSA,L]
 RewriteRule ^u/[a-z0-9-]+/?$ share.php [L]
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteCond %{REQUEST_FILENAME} !-d

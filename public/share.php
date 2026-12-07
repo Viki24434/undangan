@@ -21,8 +21,11 @@ try {
         echo $shell;
         exit();
     }
-    $backend =
-        getenv('UNDANGAN_BACKEND_PATH') ?: dirname(__DIR__, 2) . '/undangan-back';
+    $hostedBackend = dirname(__DIR__) . '/undangan-back';
+    $defaultBackend = is_file($hostedBackend . '/bootstrap.php')
+        ? $hostedBackend
+        : dirname(__DIR__, 2) . '/undangan-back';
+    $backend = getenv('UNDANGAN_BACKEND_PATH') ?: $defaultBackend;
     $config = require rtrim($backend, '/\\') . '/bootstrap.php';
     $db = new App\Core\Database($config['database']);
     $sharing = new App\Controllers\ShareController(

@@ -10,6 +10,8 @@ lerna-debug.log*
 node_modules
 dist
 dist-ssr
+/undangan-hostinger.zip
+/undangan-hostinger.zip.tmp
 *.local
 
 # Editor directories and files
