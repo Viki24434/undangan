@@ -1,9 +1,10 @@
-﻿import { Suspense, useEffect, useState } from 'react';
+import { Suspense, useEffect, useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { resolveTemplate } from '../config/templateRenderer';
 import { invitationService } from '../services/api';
 import { InvitationContext } from '../components/Invitation/InvitationContext';
 import MobileWrapper from '../components/MobileWrapper/MobileWrapper';
+import PageLoader from '../components/PageLoader';
 import './InvitationPage.css';
 
 export default function TemplateViewer() {
@@ -52,13 +53,7 @@ export default function TemplateViewer() {
     return () => controller.abort();
   }, [id]);
 
-  if (state.id !== id) {
-    return (
-      <div className="invitation-page-state" role="status">
-        Memuat template dari server…
-      </div>
-    );
-  }
+  if (state.id !== id) return <PageLoader message="Memuat template…" />;
   if (state.error || !renderer || !state.template) {
     return (
       <div className="invitation-page-state">
@@ -97,13 +92,7 @@ export default function TemplateViewer() {
         orderTo={orderTo}
         orderError={state.socialError}
       >
-        <Suspense
-          fallback={
-            <div className="invitation-page-state" role="status">
-              Memuat desain…
-            </div>
-          }
-        >
+        <Suspense fallback={<PageLoader message="Memuat desain…" />}>
           <Template key={id} />
         </Suspense>
       </MobileWrapper>

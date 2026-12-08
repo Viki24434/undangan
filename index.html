@@ -8,11 +8,27 @@
       name="description"
       content="Ciptala — buat undangan digital yang personal untuk momen berarti."
     />
+    <link rel="stylesheet" href="/src/styles/page-loader.css" />
     <meta name="theme-color" content="#151b18" />
     <title>Ciptala — Undangan Digital</title>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <div class="page-loader">
+        <div class="page-loader__content">
+          <img class="page-loader__symbol" src="/assets/brand/logo-symbol.png" alt="" width="360" height="375" />
+          <span class="page-loader__brand">Ciptala</span>
+          <p role="status">Memuat halaman&hellip;</p>
+          <span class="page-loader__activity" aria-hidden="true"></span>
+        </div>
+      </div>
+    </div>
+    <noscript>
+      <style>#root { display: none; }</style>
+      <div class="page-loader">
+        <p>Aktifkan JavaScript untuk membuka Ciptala.</p>
+      </div>
+    </noscript>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>
