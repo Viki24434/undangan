@@ -70,7 +70,7 @@ export default function TemplateCollection({ catalog, pricing }) {
       {loading || error ? (
         <CollectionState loading={loading} error={error} retry={retry} />
       ) : templates.length ? (
-        <div className="invite-collection-grid">
+        <div className="template-card-grid">
           {templates.slice(0, 6).map((template) => (
             <TemplateCard
               key={template.id}
@@ -78,18 +78,6 @@ export default function TemplateCollection({ catalog, pricing }) {
               pricing={pricing}
             />
           ))}
-          <aside className="invite-collection-note">
-            <span className="invite-flower">✳</span>
-            <span className="invite-eyebrow">BUKAN SEKADAR UNDANGAN</span>
-            <h3>Awal yang indah untuk hari istimewa.</h3>
-            <p>
-              Lihat demo, jelajahi setiap detail, dan temukan inspirasi untuk
-              merayakan ceritamu.
-            </p>
-            <Link className="invite-text-link" to="/katalog">
-              Temukan desainmu <Arrow />
-            </Link>
-          </aside>
         </div>
       ) : (
         <div className="invite-empty">

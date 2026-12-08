@@ -212,7 +212,7 @@ export default function CatalogContent() {
         {loading || error ? (
           <CollectionState loading={loading} error={error} retry={retry} />
         ) : templates.length > 0 ? (
-          <div className="catalog-grid">
+          <div className="template-card-grid">
             {templates.map((template) => (
               <TemplateCard
                 key={template.id}

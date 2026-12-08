@@ -33,8 +33,7 @@
   margin: 0;
 }
 .invite-home h1,
-.invite-home h2,
-.invite-collection-note h3 {
+.invite-home h2 {
   font-family: Georgia, 'Times New Roman', serif;
   font-weight: 400;
   line-height: 1.1;
@@ -168,10 +167,11 @@
 }
 .home-collection-tools {
   display: flex;
+  align-items: center;
   justify-content: space-between;
-  gap: 18px;
+  gap: 8px 18px;
   flex-wrap: wrap;
-  margin: -8px 0 24px;
+  margin: 0 0 24px;
   font-size: 12px;
 }
 .home-collection-tools p {
@@ -420,11 +420,6 @@
   border-color: var(--ink);
   color: white;
 }
-.invite-collection-grid {
-  display: grid;
-  grid-template-columns: 1.3fr 1fr;
-  gap: 32px;
-}
 .invite-template-art {
   position: relative;
   aspect-ratio: 9 / 16;
@@ -456,33 +451,6 @@
 .invite-template-caption p {
   font-size: 12px;
   margin-top: 5px;
-}
-.invite-collection-note {
-  padding: 35px 40px;
-  border: 1px solid var(--line);
-  border-radius: 12px;
-  background: #f1f0e6;
-  display: flex;
-  align-items: flex-start;
-  flex-direction: column;
-  justify-content: center;
-}
-.invite-flower {
-  color: #a78e59;
-  font-size: 54px;
-  line-height: 1;
-  margin-bottom: 25px;
-}
-.invite-collection-note .invite-eyebrow {
-  font-size: 9px;
-}
-.invite-collection-note h3 {
-  font-size: 36px;
-  letter-spacing: -1px;
-}
-.invite-collection-note p {
-  font-size: 13px;
-  margin: 20px 0 27px;
 }
 .invite-empty {
   text-align: center;
@@ -794,13 +762,6 @@
   }
   .invite-home h2 {
     letter-spacing: -1.5px;
-  }
-  .invite-collection-grid {
-    grid-template-columns: 1fr;
-    gap: 20px;
-  }
-  .invite-collection-note {
-    padding: 30px;
   }
   .invite-feature-grid {
     gap: 12px;
