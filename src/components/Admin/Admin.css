@@ -483,3 +483,14 @@
     padding: 30px 25px;
   }
 }
+
+.admin-music-preview {
+  display: grid;
+  align-content: start;
+  gap: 8px;
+  min-width: 0;
+}
+
+.admin-music-preview audio {
+  width: 100%;
+}

@@ -1,4 +1,4 @@
-﻿import { useInvitation } from './InvitationContext';
+import { useInvitation } from './InvitationContext';
 import { lazy, Suspense, useContext, useEffect, useRef, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import DecorationLayer from '../Ornament/DecorationLayer';
@@ -8,6 +8,10 @@ import { platinumScenes } from '../../config/platinumScenes';
 import GuestGuide from './GuestGuide';
 import GuestPhotoUpload from './GuestPhotoUpload';
 import InvitationMusic from './InvitationMusic';
+import {
+  defaultInvitationTrack,
+  libraryTrack,
+} from '../../config/invitationMusic';
 import { invitationVariants } from './invitationVariants';
 import PlatinumNavbar from '../Navbar/PlatinumNavbar/PlatinumNavbar';
 import PlatinumMotion from '../Animation/PlatinumMotion/PlatinumMotion';
@@ -76,12 +80,11 @@ function InvitationLayoutContent({
   const musicRef = useRef(null);
   const coverTimerRef = useRef(null);
   const musicEnabled = invitation?.data.musicEnabled !== false;
-  const defaultMusic = /birthday/.test(theme)
-    ? '/audio/celebration.wav'
-    : /celestial|moon|aurora/.test(theme)
-      ? '/audio/starlight.wav'
-      : '/audio/romance.wav';
-  const musicUrl = invitation?.data.musicUrl || defaultMusic;
+  const savedMusic = invitation?.data.musicUrl;
+  const musicTrack = savedMusic
+    ? libraryTrack(savedMusic)
+    : defaultInvitationTrack(invitation?.data, theme);
+  const musicUrl = savedMusic || musicTrack.src;
   const Cover =
     invitationVariants.cover[variants.cover] || invitationVariants.cover[2];
   const Hero =
@@ -289,6 +292,17 @@ function InvitationLayoutContent({
               <DecorationLayer items={decorations.closing} />
             </Closing>
           </PlatinumChapter>
+          {musicEnabled && musicTrack?.source && (
+            <footer className="invitation-music-credit">
+              <a href={musicTrack.source} target="_blank" rel="noreferrer">
+                {musicTrack.title} ? {musicTrack.artist}
+              </a>
+              {' ? '}
+              <a href={musicTrack.license} target="_blank" rel="noreferrer">
+                CC BY 4.0
+              </a>
+            </footer>
+          )}
         </main>
       )}
       {(!opened || coverOpening) && (

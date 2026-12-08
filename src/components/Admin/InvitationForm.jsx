@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import ImageField from './ImageField';
+import InvitationMusicFields from './InvitationMusicFields';
 import RepeatableFields from './RepeatableFields';
 import { prayerTemplates } from './prayerTemplates';
 import { packageName } from '../../config/invitationPackages';
@@ -177,36 +178,7 @@ export default function InvitationForm({
             />
           </section>
         )}
-        <section className="admin-form-section">
-          <h2>Musik undangan</h2>
-          <div className="admin-field-grid">
-            <label>
-              Musik latar
-              <select
-                value={data.musicEnabled === false ? 'off' : 'on'}
-                onChange={(event) =>
-                  detail('musicEnabled', event.target.value === 'on')
-                }
-              >
-                <option value="on">Aktif</option>
-                <option value="off">Nonaktif</option>
-              </select>
-            </label>
-            <label>
-              URL audio pilihan (opsional)
-              <input
-                type="url"
-                value={data.musicUrl || ''}
-                placeholder="https://contoh.com/musik.mp3"
-                onChange={(event) => detail('musicUrl', event.target.value)}
-              />
-              <small>
-                Kosongkan untuk musik bawaan tema. Gunakan tautan langsung file
-                audio.
-              </small>
-            </label>
-          </div>
-        </section>
+        <InvitationMusicFields data={data} disabled={busy} onChange={detail} />
         <section className="admin-form-section">
           <h2>Tampilan slideshow</h2>
           <label>

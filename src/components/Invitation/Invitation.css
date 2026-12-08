@@ -880,3 +880,11 @@
 .celebration-template[data-page-hidden='true'] *::after {
   animation-play-state: paused !important;
 }
+
+.invitation-music-credit {
+  padding: 14px 80px 14px 18px;
+  background: var(--color-bg);
+  color: var(--color-text);
+  text-align: center;
+  font-size: 11px;
+}
