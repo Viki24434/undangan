@@ -12,6 +12,8 @@ dist
 dist-ssr
 /undangan-hostinger.zip
 /undangan-hostinger.zip.tmp
+/undangan-hostinger-code.zip
+/undangan-hostinger-code.zip.tmp
 *.local
 
 # Editor directories and files

@@ -7,6 +7,7 @@
     "dev": "vite",
     "build": "vite build",
     "build:hostinger": "node scripts/build-hostinger.mjs",
+    "build:hostinger:code": "node scripts/build-hostinger.mjs --code-only",
     "lint": "eslint .",
     "preview": "vite preview",
     "optimize:assets": "node scripts/optimize-artwork.mjs"
