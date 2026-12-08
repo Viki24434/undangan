@@ -74,6 +74,17 @@
   height: 0;
 }
 @media (max-width: 768px) {
+  html:has(#root > .mw-desktop-bg) {
+    background-color: #1a1a1a;
+    overscroll-behavior-y: none;
+  }
+
+  #root:has(> .mw-desktop-bg) {
+    /* Keep the page as tall as the scrollable frame when browser bars show. */
+    min-height: 100vh;
+    min-height: 100dvh;
+  }
+
   .mw-desktop-bg {
     position: relative;
     display: block;
@@ -90,6 +101,7 @@
     height: 100vh;
     max-height: none;
     --invitation-screen-height: 100vh;
+    overscroll-behavior-y: none;
     border: none;
     border-radius: 0;
     box-shadow: none;
