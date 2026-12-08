@@ -1,7 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 
-function inject(html, head) {
+export function inject(html, head) {
   return html
     .replace(/<title\b[^>]*>[\s\S]*?<\/title>/gi, '')
     .replace(/<meta\b(?=[^>]*\bname=["']description["'])[^>]*>/gi, '')
