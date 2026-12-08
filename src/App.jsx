@@ -1,6 +1,7 @@
 import { lazy, Suspense } from 'react';
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import PageLoader from './components/PageLoader';
+import SiteMetadata from './components/SiteMetadata';
 
 const AdminLayout = lazy(() => import('./components/Admin/AdminLayout'));
 const AdminLogin = lazy(() => import('./pages/Admin/AdminLogin'));
@@ -32,6 +33,7 @@ const ConsumerEditor = lazy(() => import('./pages/ConsumerEditor'));
 function App() {
   return (
     <BrowserRouter>
+      <SiteMetadata />
       <Suspense fallback={<PageLoader />}>
         <Routes>
           <Route path="/admin/login" element={<AdminLogin />} />
