@@ -1,13 +1,14 @@
 import express from 'express';
 import { createProxyMiddleware } from 'http-proxy-middleware';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import process from 'node:process';
 import { inject } from './invitationSharePlugin.js';
-import { publicAssetOrigin } from './publicAssetOrigin.js';
+import { ciptalaAssetOrigin, publicAssetOrigin } from './publicAssetOrigin.js';
 
 const backend = new URL(process.env.BACKEND_URL ?? 'http://127.0.0.1:3001');
-const assetOrigin = publicAssetOrigin(process.env.PUBLIC_ASSET_ORIGIN);
+const hasBundledAssets = existsSync(new URL('../dist/assets/brand/logo-symbol.png', import.meta.url));
+const assetOrigin = publicAssetOrigin(process.env.PUBLIC_ASSET_ORIGIN) || (hasBundledAssets ? '' : ciptalaAssetOrigin);
 if (!['http:', 'https:'].includes(backend.protocol) || backend.username || backend.password || backend.pathname !== '/' || backend.search || backend.hash) {
   throw new Error('BACKEND_URL harus berupa origin backend, misalnya https://api.ciptala.com.');
 }

@@ -10,6 +10,9 @@ lerna-debug.log*
 node_modules
 dist
 dist-ssr
+/public/assets/
+/public/audio/
+/public/downloads/
 /undangan-hostinger.zip
 /undangan-hostinger.zip.tmp
 /undangan-hostinger-code.zip

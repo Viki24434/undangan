@@ -2,6 +2,7 @@ import { cp, readFile, readdir, writeFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 
 const directories = new Set(['assets', 'audio', 'downloads']);
+export const ciptalaAssetOrigin = 'https://assets.ciptala.com';
 
 export function publicAssetOrigin(value) {
   if (!value) return '';
