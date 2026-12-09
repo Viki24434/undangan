@@ -4,8 +4,10 @@ import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import process from 'node:process';
 import { inject } from './invitationSharePlugin.js';
+import { publicAssetOrigin } from './publicAssetOrigin.js';
 
 const backend = new URL(process.env.BACKEND_URL ?? 'http://127.0.0.1:3001');
+const assetOrigin = publicAssetOrigin(process.env.PUBLIC_ASSET_ORIGIN);
 if (!['http:', 'https:'].includes(backend.protocol) || backend.username || backend.password || backend.pathname !== '/' || backend.search || backend.hash) {
   throw new Error('BACKEND_URL harus berupa origin backend, misalnya https://api.ciptala.com.');
 }
@@ -60,6 +62,9 @@ app.use((req, res, next) => {
 });
 app.use(express.static(dist, { index: false }));
 app.get('/{*path}', (req, res, next) => {
+  if (assetOrigin && /^\/(?:assets|audio|downloads)\//.test(req.path)) {
+    return res.redirect(302, assetOrigin + req.originalUrl);
+  }
   if (/\.[^/]+$/.test(req.path)) return next();
   res.set('Cache-Control', 'no-store').type('html').send(index);
 });
